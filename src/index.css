@@ -1,30 +1,233 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-on-accent: var(--theme-on-accent);
 }
 
-body {
-  background-color: #0b0f19;
-  color: #f3f4f6;
-  font-family: var(--font-sans);
+/* ============================================================================
+   Theme 1 (Default): Midnight Gold — Deep Navy + Light Yellow + Indigo
+   ============================================================================ */
+:root,
+[data-theme="midnight-gold"] {
+  --app-bg: #060813;
+  --surface-card: #0d1222;
+  --surface-input: #080c16;
+  --theme-on-accent: #fef9c3;
+  --glow-1: rgba(79, 70, 229, 0.3);
+  --glow-2: rgba(8, 145, 178, 0.3);
+  --glow-3: rgba(147, 51, 234, 0.25);
+  --scrollbar-track: #0d1222;
+  --scrollbar-thumb: #1e293b;
+  --scrollbar-thumb-hover: #334155;
+  --placeholder-color: rgba(254, 240, 138, 0.45);
 }
 
-/* Custom Webkit scrollbar for premium feel */
+/* ============================================================================
+   Theme 2: Obsidian Cyan — Deep Ocean Charcoal + Ice White + Electric Cyan
+   ============================================================================ */
+[data-theme="obsidian-cyan"] {
+  --app-bg: #050b12;
+  --surface-card: #0b1623;
+  --surface-input: #071019;
+  --theme-on-accent: #f0f9ff;
+  --glow-1: rgba(6, 182, 212, 0.26);
+  --glow-2: rgba(14, 165, 233, 0.24);
+  --glow-3: rgba(20, 184, 166, 0.2);
+  --scrollbar-track: #08121c;
+  --scrollbar-thumb: #163047;
+  --scrollbar-thumb-hover: #1e4263;
+  --placeholder-color: rgba(186, 230, 253, 0.45);
+
+  --color-yellow-100: #f0f9ff;
+  --color-yellow-200: #bae6fd;
+  --color-indigo-200: #a5f3fc;
+  --color-indigo-300: #67e8f9;
+  --color-indigo-400: #22d3ee;
+  --color-indigo-500: #06b6d4;
+  --color-indigo-600: #0891b2;
+  --color-slate-800: #102436;
+  --color-slate-900: #0b1826;
+  --color-slate-950: #060e17;
+}
+
+/* ============================================================================
+   Theme 3: Emerald Nocturne — Deep Pine Obsidian + Mint Ivory + Emerald
+   ============================================================================ */
+[data-theme="forest-emerald"] {
+  --app-bg: #040d0a;
+  --surface-card: #0a1c15;
+  --surface-input: #06130e;
+  --theme-on-accent: #ecfdf5;
+  --glow-1: rgba(16, 185, 129, 0.24);
+  --glow-2: rgba(20, 184, 166, 0.22);
+  --glow-3: rgba(132, 204, 22, 0.14);
+  --scrollbar-track: #071410;
+  --scrollbar-thumb: #133629;
+  --scrollbar-thumb-hover: #1b4d3a;
+  --placeholder-color: rgba(187, 247, 208, 0.45);
+
+  --color-yellow-100: #ecfdf5;
+  --color-yellow-200: #bbf7d0;
+  --color-indigo-200: #a7f3d0;
+  --color-indigo-300: #6ee7b7;
+  --color-indigo-400: #34d399;
+  --color-indigo-500: #10b981;
+  --color-indigo-600: #059669;
+  --color-slate-800: #112d22;
+  --color-slate-900: #0b1f17;
+  --color-slate-950: #05110c;
+}
+
+/* ============================================================================
+   Theme 4: Volcanic Ember — Smoked Espresso + Warm Champagne + Amber Orange
+   ============================================================================ */
+[data-theme="crimson-amber"] {
+  --app-bg: #0f0907;
+  --surface-card: #1c110e;
+  --surface-input: #140c0a;
+  --theme-on-accent: #fff7ed;
+  --glow-1: rgba(249, 115, 22, 0.24);
+  --glow-2: rgba(245, 158, 11, 0.2);
+  --glow-3: rgba(225, 29, 72, 0.2);
+  --scrollbar-track: #160d0b;
+  --scrollbar-thumb: #3b231c;
+  --scrollbar-thumb-hover: #543329;
+  --placeholder-color: rgba(254, 215, 170, 0.45);
+
+  --color-yellow-100: #fff7ed;
+  --color-yellow-200: #fed7aa;
+  --color-indigo-200: #fed7aa;
+  --color-indigo-300: #fdba74;
+  --color-indigo-400: #fb923c;
+  --color-indigo-500: #f97316;
+  --color-indigo-600: #ea580c;
+  --color-slate-800: #2e1b16;
+  --color-slate-900: #1f120f;
+  --color-slate-950: #120a08;
+}
+
+/* ============================================================================
+   Theme 5: Royal Amethyst — Deep Plum Obsidian + Lavender Pearl + Violet
+   ============================================================================ */
+[data-theme="amethyst-frost"] {
+  --app-bg: #0a0612;
+  --surface-card: #160e26;
+  --surface-input: #10091c;
+  --theme-on-accent: #faf5ff;
+  --glow-1: rgba(168, 85, 247, 0.28);
+  --glow-2: rgba(217, 70, 239, 0.22);
+  --glow-3: rgba(99, 102, 241, 0.22);
+  --scrollbar-track: #110a1e;
+  --scrollbar-thumb: #2e1e4d;
+  --scrollbar-thumb-hover: #422b6e;
+  --placeholder-color: rgba(233, 213, 255, 0.45);
+
+  --color-yellow-100: #faf5ff;
+  --color-yellow-200: #e9d5ff;
+  --color-indigo-200: #e9d5ff;
+  --color-indigo-300: #d8b4fe;
+  --color-indigo-400: #c084fc;
+  --color-indigo-500: #a855f7;
+  --color-indigo-600: #9333ea;
+  --color-slate-800: #24163d;
+  --color-slate-900: #170e29;
+  --color-slate-950: #0d0717;
+}
+
+/* ============================================================================
+   Theme 6: Daylight Editorial — Warm Porcelain Light Mode + Crisp Slate Ink
+   ============================================================================ */
+[data-theme="daylight-ivory"] {
+  --app-bg: #f7f5f0;
+  --surface-card: #ffffff;
+  --surface-input: #f1efe9;
+  --theme-on-accent: #ffffff;
+  --glow-1: rgba(79, 70, 229, 0.08);
+  --glow-2: rgba(14, 165, 233, 0.08);
+  --glow-3: rgba(245, 158, 11, 0.07);
+  --scrollbar-track: #ebe8e0;
+  --scrollbar-thumb: #c5bfb2;
+  --scrollbar-thumb-hover: #9e9686;
+  --placeholder-color: rgba(51, 65, 85, 0.55);
+
+  /* Primary typography mapped to deep slate ink on light porcelain */
+  --color-yellow-100: #0f172a;
+  --color-yellow-200: #1e293b;
+
+  /* Glass overlay & divider tokens inverted cleanly for light surfaces */
+  --color-white: #0f172a;
+  --color-black: #cbd5e1;
+
+  /* Surface & border neutral ramp */
+  --color-slate-700: #cbd5e1;
+  --color-slate-800: #e2e8f0;
+  --color-slate-900: #ffffff;
+  --color-slate-950: #f1f5f9;
+
+  /* Deepened high-contrast accents for WCAG AA legibility on light paper */
+  --color-indigo-200: #4338ca;
+  --color-indigo-300: #4338ca;
+  --color-indigo-400: #4338ca;
+  --color-indigo-500: #4f46e5;
+  --color-indigo-600: #4338ca;
+
+  --color-emerald-300: #047857;
+  --color-emerald-400: #047857;
+  --color-amber-300: #b45309;
+  --color-amber-400: #b45309;
+  --color-rose-300: #be123c;
+  --color-rose-400: #be123c;
+  --color-red-300: #b91c1c;
+  --color-red-400: #b91c1c;
+  --color-cyan-300: #0e7490;
+  --color-cyan-400: #0e7490;
+  --color-pink-300: #be185d;
+  --color-pink-400: #be185d;
+  --color-purple-300: #6d28d9;
+  --color-purple-400: #6d28d9;
+}
+
+@layer base {
+  body {
+    background-color: var(--app-bg);
+    color: var(--color-yellow-200);
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-yellow-100);
+  }
+
+  .font-mono,
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::placeholder {
+    color: var(--placeholder-color);
+  }
+}
+
+/* Custom Webkit scrollbar synced with active theme */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0d1222;
+  background: var(--scrollbar-track);
 }
 ::-webkit-scrollbar-thumb {
-  background: #1e293b;
+  background: var(--scrollbar-thumb);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: var(--scrollbar-thumb-hover);
 }
-

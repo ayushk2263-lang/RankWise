@@ -10,9 +10,10 @@ import DashboardTab from './components/DashboardTab';
 import ArchitectureTab from './components/ArchitectureTab';
 import ErrorBoundary from './components/ErrorBoundary';
 import { TabType, UserSession } from './types';
-import { Sparkles, Trophy, Landmark, GraduationCap, Menu } from 'lucide-react';
+import { Sparkles, Trophy, Landmark, GraduationCap } from 'lucide-react';
 import { collegesData } from './data/collegeData';
 import { initDb, cacheCollegeCatalog, saveOfflineShortlist, getOfflineShortlist } from './lib/offlineDb';
+import { ThemeId, applyTheme, getStoredTheme } from './lib/themes';
 
 // Setup high-quality guest session so predictor works instantly
 const GUEST_DEFAULT: UserSession = {
@@ -33,10 +34,15 @@ const GUEST_DEFAULT: UserSession = {
 export default function App() {
   const [currentTab, setTab] = useState<TabType>('predictor');
   const [user, setUser] = useState<UserSession | null>(GUEST_DEFAULT);
+  const [currentTheme, setCurrentTheme] = useState<ThemeId>(() => getStoredTheme());
   
   // Preset state for comparisons
   const [comparePreset, setComparePreset] = useState<{ collegeId: string; branchCode: string } | null>(null);
-const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  // Sync theme selection to document root and localStorage
+  useEffect(() => {
+    applyTheme(currentTheme);
+  }, [currentTheme]);
 
   // Load saved credentials from localStorage if present & seed offline database
   useEffect(() => {
@@ -146,63 +152,47 @@ const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   };
 
   return (
-    <div className="min-h-screen bg-[#060813] text-slate-200 flex flex-col md:flex-row font-sans relative overflow-x-hidden">
+    <div className="min-h-screen bg-[var(--app-bg)] text-yellow-200 flex flex-col md:flex-row font-sans relative overflow-x-hidden transition-colors duration-200">
       {/* Frosted Glass Mesh Gradient Background elements */}
       <div className="absolute inset-0 z-0 opacity-40 pointer-events-none">
-        <div className="absolute top-[-10%] left-[-15%] w-[60%] h-[60%] rounded-full bg-indigo-600/30 blur-[120px]"></div>
-        <div className="absolute bottom-[-10%] right-[-15%] w-[60%] h-[60%] rounded-full bg-cyan-600/30 blur-[120px]"></div>
-        <div className="absolute top-[30%] left-[35%] w-[45%] h-[45%] rounded-full bg-purple-600/25 blur-[120px]"></div>
+        <div
+          className="absolute top-[-10%] left-[-15%] w-[60%] h-[60%] rounded-full blur-[120px] transition-colors duration-300"
+          style={{ backgroundColor: 'var(--glow-1)' }}
+        ></div>
+        <div
+          className="absolute bottom-[-10%] right-[-15%] w-[60%] h-[60%] rounded-full blur-[120px] transition-colors duration-300"
+          style={{ backgroundColor: 'var(--glow-2)' }}
+        ></div>
+        <div
+          className="absolute top-[30%] left-[35%] w-[45%] h-[45%] rounded-full blur-[120px] transition-colors duration-300"
+          style={{ backgroundColor: 'var(--glow-3)' }}
+        ></div>
       </div>
 
       {/* Structural Sidebar Panel */}
-      {/* Desktop Sidebar */}
-<div className="hidden md:block">
-  <Sidebar
-    currentTab={currentTab}
-    setTab={setTab}
-    user={user}
-    onLogout={handleLogout}
-    onOpenLogin={() => setTab('dashboard')}
-  />
-</div>
+      <Sidebar 
+        currentTab={currentTab} 
+        setTab={setTab} 
+        user={user}
+        onLogout={handleLogout}
+        onOpenLogin={() => setTab('dashboard')}
+        currentTheme={currentTheme}
+        onSelectTheme={setCurrentTheme}
+      />
 
-{/* Mobile Navigation */}
-{mobileMenuOpen && (
-  <div className="md:hidden fixed inset-0 z-50 bg-black/80 overflow-y-auto">
-    <Sidebar
-      currentTab={currentTab}
-      setTab={(tab) => {
-        setTab(tab);
-        setMobileMenuOpen(false);
-      }}
-      user={user}
-      onLogout={handleLogout}
-      onOpenLogin={() => {
-        setTab('dashboard');
-        setMobileMenuOpen(false);
-      }}
-    />
-  </div>
-)}      {/* Primary content Workspace details */}
-      <main className="flex-1 md:ml-64 min-h-screen p-4 sm:p-6 lg:p-12 pb-20 relative z-10 overflow-x-hidden">        {/* App Shell top bar */}
+      {/* Primary content Workspace details */}
+      <main className="flex-1 md:ml-64 min-h-screen p-8 lg:p-12 pb-20 relative z-10 overflow-x-hidden">
+        {/* App Shell top bar */}
         <header className="flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between pb-8 mb-8 border-b border-white/10">
-<div className="md:hidden mb-4">
-  <button
-    onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-    className="p-2 rounded-lg bg-white/10 border border-white/20"
-  >
-    <Menu className="w-6 h-6 text-white" />
-  </button>
-</div>
           <div>
-            <h1 className="text-xl font-extrabold text-white tracking-tight flex items-center gap-2 font-sans uppercase">
+            <h1 className="text-xl font-extrabold text-yellow-100 tracking-tight flex items-center gap-2 font-display uppercase">
               <span>Predictive Command Portal</span>
               <span className="text-[10px] bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 font-bold px-2 py-0.5 rounded font-mono lowercase select-none">
                 beta v2.0
               </span>
             </h1>
-            <p className="text-xs text-slate-400 mt-1">
-              Active Session: <strong className="text-slate-300">{user ? user.name : 'Unregistered Guest'}</strong> 
+            <p className="text-xs text-yellow-200/70 mt-1">
+              Active Session: <strong className="text-yellow-200/85">{user ? user.name : 'Unregistered Guest'}</strong> 
               {user && (
                 <>
                   {' '}• JEE {user.examType === 'JEE-Advanced' ? 'Adv' : 'Main'} Rank <strong className="text-indigo-400 font-mono">#{user.rank}</strong>
@@ -214,11 +204,11 @@ const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
           {/* Quick global stats metrics widget */}
           <div className="flex gap-4 font-mono text-[10px]">
             <div className="backdrop-blur-md bg-white/5 p-2 px-3 border border-white/10 rounded-xl shadow-lg shadow-black/10">
-              <span className="text-slate-500 block uppercase font-bold text-[8px]">Seating Database</span>
-              <span className="text-slate-300 font-bold text-[11px]">JoSAA 2021-2025</span>
+              <span className="text-yellow-200/55 block uppercase font-bold text-[8px]">Seating Database</span>
+              <span className="text-yellow-200/85 font-bold text-[11px]">JoSAA 2021-2025</span>
             </div>
             <div className="backdrop-blur-md bg-white/5 p-2 px-3 border border-white/10 rounded-xl shadow-lg shadow-black/10">
-              <span className="text-slate-500 block uppercase font-bold text-[8px]">Target Ranks Pool</span>
+              <span className="text-yellow-200/55 block uppercase font-bold text-[8px]">Target Ranks Pool</span>
               <span className="text-indigo-400 font-bold text-[11px]">1 to 500,000</span>
             </div>
           </div>

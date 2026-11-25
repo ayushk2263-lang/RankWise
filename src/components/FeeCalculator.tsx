@@ -263,7 +263,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
     }
     return {
       label: 'Full Standard Fees',
-      style: 'bg-slate-500/10 text-slate-300 border-white/5',
+      style: 'bg-slate-500/10 text-yellow-200/85 border-white/5',
       desc: isPPPOrSelfFinance 
         ? 'Self-funded / PPP institution fees. Government-sponsored waivers are limited.' 
         : 'Family income exceeds eligibility criteria for tuition concessions.'
@@ -277,21 +277,21 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
       <div className="flex items-center gap-2 border-b border-white/5 pb-3">
         <Calculator className="w-4 h-4 text-emerald-400 shrink-0" />
         <div>
-          <h3 className="text-xs font-bold uppercase text-slate-200 tracking-wider">
+          <h3 className="text-xs font-bold uppercase text-yellow-200 tracking-wider">
             Fee & Cost of Attendance Calculator
           </h3>
-          <p className="text-[10px] text-slate-400 font-sans mt-0.5">
+          <p className="text-[10px] text-yellow-200/70 font-sans mt-0.5">
             Estimate tuition, hostel, and mess expenses tailored to your demographic bracket.
           </p>
         </div>
       </div>
 
       {/* Selectors */}
-      <div className="space-y-3 text-xs text-slate-350">
+      <div className="space-y-3 text-xs text-yellow-200/85">
         
         {/* Category Selector */}
         <div>
-          <span className="block text-[10px] uppercase font-bold text-slate-400 tracking-wide mb-1 font-mono">
+          <span className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wide mb-1 font-mono">
             Reservation Category
           </span>
           <div className="grid grid-cols-2 gap-1.5 bg-black/40 p-1 rounded-xl border border-white/5">
@@ -300,7 +300,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
               className={`py-1.5 rounded-lg font-semibold transition-all cursor-pointer ${
                 category === 'GEN_OBC_EWS'
                   ? 'bg-indigo-600/25 text-indigo-200 border border-indigo-500/30'
-                  : 'bg-transparent text-slate-400 hover:text-slate-200 border border-transparent'
+                  : 'bg-transparent text-yellow-200/70 hover:text-yellow-200 border border-transparent'
               }`}
             >
               General / OBC / EWS
@@ -310,7 +310,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
               className={`py-1.5 rounded-lg font-semibold transition-all cursor-pointer ${
                 category === 'SC_ST_PWD'
                   ? 'bg-indigo-600/25 text-indigo-200 border border-indigo-500/30'
-                  : 'bg-transparent text-slate-400 hover:text-slate-200 border border-transparent'
+                  : 'bg-transparent text-yellow-200/70 hover:text-yellow-200 border border-transparent'
               }`}
             >
               SC / ST / PwD
@@ -321,7 +321,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
         {/* Income Slab Selector */}
         <div>
           <div className="flex items-center justify-between mb-1">
-            <span className="block text-[10px] uppercase font-bold text-slate-400 tracking-wide font-mono">
+            <span className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wide font-mono">
               Annual Family Income Slab
             </span>
             {category === 'SC_ST_PWD' && hasGovWaiverSupport && (
@@ -331,12 +331,12 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
           <select
             value={incomeSlab}
             onChange={(e) => setIncomeSlab(e.target.value as any)}
-            className="w-full bg-black/50 border border-white/5 text-slate-200 rounded-xl px-2.5 py-1.8 focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+            className="w-full bg-black/50 border border-white/5 text-yellow-200 rounded-xl px-2.5 py-1.8 focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
             disabled={category === 'SC_ST_PWD' && hasGovWaiverSupport}
           >
-            <option className="bg-[#0f172a] text-slate-200" value="BELOW_1L">Below ₹1 Lakh (Lower Income Bracket)</option>
-            <option className="bg-[#0f172a] text-slate-200" value="BETWEEN_1L_5L">₹1 Lakh - ₹5 Lakhs (Middle Class Bracket)</option>
-            <option className="bg-[#0f172a] text-slate-200" value="ABOVE_5L">Above ₹5 Lakhs (Higher Class Bracket)</option>
+            <option className="bg-[var(--surface-card)] text-yellow-200" value="BELOW_1L">Below ₹1 Lakh (Lower Income Bracket)</option>
+            <option className="bg-[var(--surface-card)] text-yellow-200" value="BETWEEN_1L_5L">₹1 Lakh - ₹5 Lakhs (Middle Class Bracket)</option>
+            <option className="bg-[var(--surface-card)] text-yellow-200" value="ABOVE_5L">Above ₹5 Lakhs (Higher Class Bracket)</option>
           </select>
         </div>
 
@@ -344,8 +344,8 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
         {isPPPOrSelfFinance && (
           <div className="bg-black/30 p-2.5 rounded-xl border border-white/5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-[9px] uppercase font-bold text-slate-400 font-mono tracking-wide">PPP/Private Support Concessions</span>
-              <Info className="w-3 h-3 text-slate-500" />
+              <span className="text-[9px] uppercase font-bold text-yellow-200/70 font-mono tracking-wide">PPP/Private Support Concessions</span>
+              <Info className="w-3 h-3 text-yellow-200/55" />
             </div>
             <label className="flex items-center gap-2 cursor-pointer text-[10.5px]">
               <input
@@ -354,9 +354,9 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
                 onChange={(e) => setApplyStateScholarship(e.target.checked)}
                 className="rounded text-indigo-505 bg-black/50 border-white/10 w-3.5 h-3.5"
               />
-              <span className="text-slate-300">Apply potential State/Institute Schemes</span>
+              <span className="text-yellow-200/85">Apply potential State/Institute Schemes</span>
             </label>
-            <p className="text-[9px] text-slate-500 leading-relaxed leading-normal">
+            <p className="text-[9px] text-yellow-200/55 leading-relaxed leading-normal">
               PPP & private entities are self-funded. Government-mandated central waivers do not automatically trigger, but dynamic merits-means aid can offset costs.
             </p>
           </div>
@@ -364,7 +364,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
 
         {/* Timeframe Controller */}
         <div>
-          <span className="block text-[10px] uppercase font-bold text-slate-400 tracking-wide mb-1 font-mono">
+          <span className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wide mb-1 font-mono">
             Time Assessment Duration
           </span>
           <div className="grid grid-cols-3 gap-1 bg-black/40 p-1 rounded-xl border border-white/5 text-center">
@@ -372,8 +372,8 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
               onClick={() => setTimeframe('semester')}
               className={`py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
                 timeframe === 'semester'
-                  ? 'bg-slate-700/60 text-white'
-                  : 'text-slate-400 hover:text-slate-200'
+                  ? 'bg-slate-700/60 text-yellow-100'
+                  : 'text-yellow-200/70 hover:text-yellow-200'
               }`}
             >
               Semester
@@ -382,8 +382,8 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
               onClick={() => setTimeframe('annual')}
               className={`py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
                 timeframe === 'annual'
-                  ? 'bg-slate-700/60 text-white'
-                  : 'text-slate-400 hover:text-slate-200'
+                  ? 'bg-slate-700/60 text-yellow-100'
+                  : 'text-yellow-200/70 hover:text-yellow-200'
               }`}
             >
               Annual
@@ -392,8 +392,8 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
               onClick={() => setTimeframe('program')}
               className={`py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
                 timeframe === 'program'
-                  ? 'bg-slate-700/60 text-white'
-                  : 'text-slate-400 hover:text-slate-200'
+                  ? 'bg-slate-700/60 text-yellow-100'
+                  : 'text-yellow-200/70 hover:text-yellow-200'
               }`}
             >
               Full Program
@@ -409,7 +409,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
               onChange={(e) => setIncludeOneTime(e.target.checked)}
               className="rounded text-indigo-605 bg-black/50 border-white/10 w-3.5 h-3.5"
             />
-            <span className="text-slate-300">Include first-semester one-time deposit ({formatCurrency(base.oneTimeAdmission)})</span>
+            <span className="text-yellow-200/85">Include first-semester one-time deposit ({formatCurrency(base.oneTimeAdmission)})</span>
           </label>
         )}
       </div>
@@ -419,14 +419,14 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
         <div className="flex items-center justify-between border-b border-white/5 pb-2">
           <div className="flex items-center gap-1.5">
             <Award className="w-4 h-4 text-emerald-400 shrink-0 animate-pulse" />
-            <span className="block text-[10px] uppercase font-bold text-slate-300 tracking-wider font-mono">
+            <span className="block text-[10px] uppercase font-bold text-yellow-200/85 tracking-wider font-mono">
               Institutional Scholarships & Aid Concessions
             </span>
           </div>
-          <span className="text-[9.5px] text-slate-500 font-medium">Factor in Merit/Means assistance</span>
+          <span className="text-[9.5px] text-yellow-200/55 font-medium">Factor in Merit/Means assistance</span>
         </div>
 
-        <p className="text-[10.5px] text-slate-400 leading-normal">
+        <p className="text-[10.5px] text-yellow-200/70 leading-normal">
           Select available scholarships or waivers at {college.name} to view your personalized net cost:
         </p>
 
@@ -455,7 +455,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
                 className={`p-3 rounded-xl border text-left select-none relative overflow-hidden group transition-all duration-200 cursor-pointer ${
                   isSelected 
                     ? 'bg-amber-500/10 border-amber-500/40 shadow-md shadow-amber-500/5' 
-                    : 'bg-[#1e293b]/20 border-white/5 hover:border-white/10'
+                    : 'bg-[var(--surface-card)] border-white/5 hover:border-white/10'
                 }`}
               >
                 {isSelected && (
@@ -465,7 +465,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
                 <div className="flex items-start justify-between gap-3">
                   <div className="space-y-1">
                     <div className="flex items-center gap-1.5 flex-wrap">
-                      <span className="font-sans font-bold text-[11.5px] text-slate-200 leading-snug group-hover:text-amber-300 transition-colors">
+                      <span className="font-sans font-bold text-[11.5px] text-yellow-200 leading-snug group-hover:text-amber-300 transition-colors">
                         {s.name}
                       </span>
                       {s.type === 'merit' && (
@@ -478,12 +478,12 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
                         <span className="text-[8px] font-mono font-bold bg-purple-500/10 border border-purple-500/20 text-purple-300 px-1 py-0.2 rounded uppercase tracking-wider">Endowment</span>
                       )}
                     </div>
-                    <p className="text-[10px] text-slate-400 leading-normal">
+                    <p className="text-[10px] text-yellow-200/70 leading-normal">
                       {s.description}
                     </p>
                     <div className="flex items-center gap-1.5 text-[9px] font-mono pt-0.5">
-                      <span className="text-slate-500 uppercase font-black">Eligibility:</span>
-                      <span className={`${meetsIncome ? 'text-slate-350' : 'text-rose-450 font-semibold'}`}>
+                      <span className="text-yellow-200/55 uppercase font-black">Eligibility:</span>
+                      <span className={`${meetsIncome ? 'text-yellow-200/85' : 'text-rose-450 font-semibold'}`}>
                         {s.eligibility}
                         {!meetsIncome && " (Current household income bracket above threshold)"}
                       </span>
@@ -494,7 +494,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
                     <span className="text-[11.5px] font-mono font-extrabold text-[#facc15] block">
                       -{displayAmt}
                     </span>
-                    <span className="text-[8px] text-slate-500 block uppercase font-mono mt-0.5">
+                    <span className="text-[8px] text-yellow-200/55 block uppercase font-mono mt-0.5">
                       {timeframe === 'semester' ? 'semester' : timeframe === 'program' ? '4-yrs total' : 'annual'}
                     </span>
                   </div>
@@ -504,7 +504,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
                   <span className={`text-[9px] font-mono uppercase font-black tracking-wide px-2 py-0.5 rounded-lg border transition-all ${
                     isSelected
                       ? 'bg-amber-400/20 text-[#facc15] border-amber-400/40'
-                      : 'bg-black/20 text-slate-400 border-slate-700/60 hover:border-slate-500 hover:text-slate-200'
+                      : 'bg-black/20 text-yellow-200/70 border-slate-700/60 hover:border-slate-500 hover:text-yellow-200'
                   }`}>
                     {isSelected ? "✓ Aid factored into Net Cost" : "+ Apply Concession"}
                   </span>
@@ -518,7 +518,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
       {/* Financial Results Panel */}
       <div className="p-4 rounded-xl border border-white/10 bg-black/40 space-y-4">
         <div className="flex items-center justify-between border-b border-white/5 pb-2">
-          <span className="text-[10px] font-mono uppercase font-bold text-slate-400">{getTimeframeLabel()} Quote</span>
+          <span className="text-[10px] font-mono uppercase font-bold text-yellow-200/70">{getTimeframeLabel()} Quote</span>
           <span className={`text-[9px] font-mono uppercase font-bold px-1.5 py-0.5 rounded border ${waiverTag.style}`}>
             {waiverTag.label}
           </span>
@@ -529,18 +529,18 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
           
           {/* Tuition Row */}
           <div className="space-y-1">
-            <div className="flex justify-between items-center text-slate-300">
-              <span className="flex items-center gap-1.5 text-slate-450">
+            <div className="flex justify-between items-center text-yellow-200/85">
+              <span className="flex items-center gap-1.5 text-yellow-200/70">
                 <School className="w-3.5 h-3.5 text-indigo-400" />
                 Tuition Fees
               </span>
               <div className="text-right">
                 {waiverAmount > 0 && (
-                  <span className="line-through text-[10px] text-slate-500 mr-1.5 font-mono">
+                  <span className="line-through text-[10px] text-yellow-200/55 mr-1.5 font-mono">
                     {formatCurrency(originalTuition)}
                   </span>
                 )}
-                <span className="font-bold text-white font-mono">{formatCurrency(effectiveTuition)}</span>
+                <span className="font-bold text-yellow-100 font-mono">{formatCurrency(effectiveTuition)}</span>
               </div>
             </div>
             {waiverAmount > 0 && (
@@ -552,38 +552,38 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
           </div>
 
           {/* Hostel Row */}
-          <div className="flex justify-between items-center text-slate-300">
-            <span className="flex items-center gap-1.5 text-slate-450">
+          <div className="flex justify-between items-center text-yellow-200/85">
+            <span className="flex items-center gap-1.5 text-yellow-200/70">
               <CreditCard className="w-3.5 h-3.5 text-indigo-400" />
               Hostel Accommodation & Utilities
             </span>
-            <span className="font-semibold text-white font-mono">{formatCurrency(totalHostel)}</span>
+            <span className="font-semibold text-yellow-100 font-mono">{formatCurrency(totalHostel)}</span>
           </div>
 
           {/* Mess Row */}
-          <div className="flex justify-between items-center text-slate-300">
-            <span className="flex items-center gap-1.5 text-slate-450">
+          <div className="flex justify-between items-center text-yellow-200/85">
+            <span className="flex items-center gap-1.5 text-yellow-200/70">
               <Wallet className="w-3.5 h-3.5 text-indigo-400" />
               Mess Charges (Food & Catering)
             </span>
-            <span className="font-semibold text-white font-mono">{formatCurrency(totalMess)}</span>
+            <span className="font-semibold text-yellow-100 font-mono">{formatCurrency(totalMess)}</span>
           </div>
 
           {/* One-time admission fee */}
           {oneTimeFee > 0 && (
-            <div className="flex justify-between items-center text-slate-300">
-              <span className="flex items-center gap-1.5 text-slate-450">
+            <div className="flex justify-between items-center text-yellow-200/85">
+              <span className="flex items-center gap-1.5 text-yellow-200/70">
                 <Coins className="w-3.5 h-3.5 text-indigo-400" />
                 Security Deposit & Admission (One-Time)
               </span>
-              <span className="font-semibold text-white font-mono">{formatCurrency(oneTimeFee)}</span>
+              <span className="font-semibold text-yellow-100 font-mono">{formatCurrency(oneTimeFee)}</span>
             </div>
           )}
 
           {/* Scholarship Concessions Row */}
           {totalScholarshipRefund > 0 && (
             <div className="space-y-1 pt-1 border-t border-dashed border-white/10 animate-fade-in text-xs">
-              <div className="flex justify-between items-center text-slate-300">
+              <div className="flex justify-between items-center text-yellow-200/85">
                 <span className="flex items-center gap-1.5 text-amber-300 font-bold">
                   <Award className="w-3.5 h-3.5 text-amber-400 animate-pulse shrink-0" />
                   Scholarship Deductions
@@ -598,7 +598,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
 
           {/* CSS Horizontal stack graph visualization (100% distribution slider) */}
           <div className="space-y-1 pt-1">
-            <div className="text-[9px] uppercase font-bold text-slate-550 tracking-wider font-mono">Gross Expense Allocation Weighting</div>
+            <div className="text-[9px] uppercase font-bold text-yellow-200/55 tracking-wider font-mono">Gross Expense Allocation Weighting</div>
             <div className="h-2 w-full bg-slate-800 rounded-full overflow-hidden flex">
               {(() => {
                 const baseExpenseSum = effectiveTuition + totalHostel + totalMess + oneTimeFee;
@@ -635,7 +635,7 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
             </div>
             
             {/* Color index indicators */}
-            <div className="flex flex-wrap gap-2 text-[9px] text-slate-400 font-mono">
+            <div className="flex flex-wrap gap-2 text-[9px] text-yellow-200/70 font-mono">
               {(() => {
                 const baseExpenseSum = effectiveTuition + totalHostel + totalMess + oneTimeFee;
                 return (
@@ -667,10 +667,10 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
           {/* NET CALCULATED RESULT */}
           <div className="border-t border-white/5 pt-3.5 mt-3 flex justify-between items-center bg-white/[0.01] -mx-4 px-4 py-2 text-indigo-200">
             <div>
-              <span className="block text-[9px] uppercase font-bold text-slate-400 tracking-wider font-mono">
+              <span className="block text-[9px] uppercase font-bold text-yellow-200/70 tracking-wider font-mono">
                 {totalScholarshipRefund > 0 ? "Personalized Net Cost" : "Total Estimated Pay"}
               </span>
-              <span className="text-[10px] text-slate-500">
+              <span className="text-[10px] text-yellow-200/55">
                 {totalScholarshipRefund > 0 ? "Concessions & aid included" : "Hostel, food & tuition combined"}
               </span>
             </div>
@@ -691,8 +691,8 @@ export default function FeeCalculator({ college }: FeeCalculatorProps) {
       <div className="bg-white/[0.01] border border-white/5 p-3 rounded-xl flex items-start gap-2.5 text-[11px] leading-relaxed">
         <PiggyBank className="w-4 h-4 text-[#f59e0b] shrink-0 mt-0.5 animate-bounce animate-duration-1000" />
         <div className="space-y-1">
-          <span className="font-bold text-slate-200 block">JoSAA Financial Counseling Guard</span>
-          <p className="text-slate-400">
+          <span className="font-bold text-yellow-200 block">JoSAA Financial Counseling Guard</span>
+          <p className="text-yellow-200/70">
             {waiverPercent === 100 ? (
               <span>Your bracket entitles you to a base fee waiver. Only Hostel rent and standard messing operations require personal budgeting. Check out national scholarship support for further relief.</span>
             ) : category === 'SC_ST_PWD' ? (

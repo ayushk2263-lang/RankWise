@@ -262,8 +262,8 @@ Ask below, or click any suggestion chip to begin!`
             <Sparkles className="w-5 h-5 text-indigo-400 animate-pulse" />
           </div>
           <div>
-            <h2 className="text-xl font-extrabold text-white tracking-tight font-sans">AI Admissions Advisor</h2>
-            <p className="text-xs text-slate-400 mt-0.5 font-sans">
+            <h2 className="text-xl font-extrabold text-yellow-100 tracking-tight font-display">AI Admissions Advisor</h2>
+            <p className="text-xs text-yellow-200/70 mt-0.5 font-sans">
               Personalized counselor powered by server-side Gemini to assist you with choice-filling tactics.
             </p>
           </div>
@@ -271,8 +271,8 @@ Ask below, or click any suggestion chip to begin!`
 
         {/* User context badge */}
         <div className="flex gap-2 relative z-10">
-          <div className="bg-black/40 border border-white/5 px-3 py-1.5 rounded-xl text-[11px] font-mono text-slate-300 shadow-inner">
-            <span className="text-slate-500 font-sans">Active Session:</span>{' '}
+          <div className="bg-black/40 border border-white/5 px-3 py-1.5 rounded-xl text-[11px] font-mono text-yellow-200/85 shadow-inner">
+            <span className="text-yellow-200/55 font-sans">Active Session:</span>{' '}
             <span className="text-indigo-400 font-bold">#{user?.rank || 2500}</span> ({user?.category || 'OPEN'})
           </div>
         </div>
@@ -298,14 +298,14 @@ Ask below, or click any suggestion chip to begin!`
                 {/* Message Content Bubble */}
                 <div className={`max-w-[80%] rounded-2xl p-4.5 text-xs tracking-wide leading-relaxed shadow-lg border relative ${
                   m.role === 'user'
-                    ? 'bg-indigo-650/15 text-slate-100 border-indigo-500/35 rounded-tr-none'
-                    : 'backdrop-blur-sm bg-black/35 border-white/5 rounded-tl-none text-slate-200 pr-11'
+                    ? 'bg-indigo-650/15 text-yellow-100 border-indigo-500/35 rounded-tr-none'
+                    : 'backdrop-blur-sm bg-black/35 border-white/5 rounded-tl-none text-yellow-200 pr-11'
                 }`}>
                   {m.role === 'assistant' && (
                     <button
                       type="button"
                       onClick={() => speakAdvice(m.content, idx)}
-                      className="absolute top-3 right-3 p-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-400 hover:text-white hover:bg-white/10 active:scale-95 transition-all cursor-pointer group shrink-0"
+                      className="absolute top-3 right-3 p-1.5 rounded-lg bg-white/5 border border-white/10 text-yellow-200/70 hover:text-yellow-100 hover:bg-white/10 active:scale-95 transition-all cursor-pointer group shrink-0"
                       title={activeSpeakingMsgIndex === idx ? "Mute Speech" : "Read Aloud"}
                     >
                       {activeSpeakingMsgIndex === idx ? (
@@ -316,13 +316,13 @@ Ask below, or click any suggestion chip to begin!`
                           <VolumeX className="w-3.5 h-3.5 text-indigo-400 ml-1 shrink-0" />
                         </div>
                       ) : (
-                        <Volume2 className="w-3.5 h-3.5 text-slate-400 group-hover:text-indigo-400 transition-colors shrink-0" />
+                        <Volume2 className="w-3.5 h-3.5 text-yellow-200/70 group-hover:text-indigo-400 transition-colors shrink-0" />
                       )}
                     </button>
                   )}
 
                   {m.role === 'assistant' ? (
-                    <div className="prose prose-invert max-w-none text-slate-250 prose-sm prose-p:leading-relaxed prose-pre:bg-black/50 prose-pre:border prose-pre:border-white/5">
+                    <div className="prose prose-invert max-w-none text-yellow-200 prose-sm prose-p:leading-relaxed prose-pre:bg-black/50 prose-pre:border prose-pre:border-white/5">
                       <Markdown>{m.content}</Markdown>
                     </div>
                   ) : (
@@ -347,9 +347,9 @@ Ask below, or click any suggestion chip to begin!`
                 <div className="backdrop-blur-sm bg-black/40 border border-white/5 rounded-2xl rounded-tl-none p-5 space-y-3 max-w-[70%] shadow-lg">
                   <div className="flex items-center gap-3">
                     <RefreshCw className="w-4 h-4 text-indigo-400 animate-spin" />
-                    <span className="font-sans font-semibold text-xs text-white">Advisory model working</span>
+                    <span className="font-sans font-semibold text-xs text-yellow-100">Advisory model working</span>
                   </div>
-                  <p className="text-[11px] text-slate-400 font-mono transition-all">
+                  <p className="text-[11px] text-yellow-200/70 font-mono transition-all">
                     {loadingStepsText[loadingStep]}
                   </p>
                   {/* Simulated bar */}
@@ -364,12 +364,12 @@ Ask below, or click any suggestion chip to begin!`
           {/* Suggested inputs chips row */}
           {!loading && (
             <div className="px-6 py-3.5 border-t border-white/5 bg-black/30 flex flex-wrap gap-2 items-center overflow-x-auto whitespace-nowrap scrollbar-none">
-              <span className="text-[10px] text-slate-500 uppercase tracking-widest font-mono font-bold shrink-0">Helper:</span>
+              <span className="text-[10px] text-yellow-200/55 uppercase tracking-widest font-mono font-bold shrink-0">Helper:</span>
               {suggestionChips.map(chip => (
                 <button
                   key={chip}
                   onClick={() => triggerCounselSubmit(chip)}
-                  className="text-[10px] bg-white/5 border border-white/10 hover:border-indigo-500/40 text-slate-300 hover:text-indigo-300 px-2.5 py-1 rounded-xl transition-all font-sans cursor-pointer active:scale-95 shrink-0"
+                  className="text-[10px] bg-white/5 border border-white/10 hover:border-indigo-500/40 text-yellow-200/85 hover:text-indigo-300 px-2.5 py-1 rounded-xl transition-all font-sans cursor-pointer active:scale-95 shrink-0"
                 >
                   {chip}
                 </button>
@@ -394,7 +394,7 @@ Ask below, or click any suggestion chip to begin!`
                     className={`p-3 rounded-xl border transition-all flex items-center justify-center shrink-0 cursor-pointer active:scale-95 duration-200 ${
                       isListening
                         ? 'bg-rose-500/10 border-rose-500/30 text-rose-400 animate-pulse'
-                        : 'bg-black/30 border-white/10 text-slate-400 hover:text-indigo-400 hover:border-indigo-500/30'
+                        : 'bg-black/30 border-white/10 text-yellow-200/70 hover:text-indigo-400 hover:border-indigo-500/30'
                     }`}
                     title={isListening ? "Recording voice... Click to pause" : "Record voice query"}
                   >
@@ -413,7 +413,7 @@ Ask below, or click any suggestion chip to begin!`
                     onChange={(e) => setUserQuery(e.target.value)}
                     disabled={loading}
                     placeholder={isListening ? "Listening... Speak clearly now" : "Ask anything (e.g. 'Is IIT Bombay CS worth it?')" }
-                    className="w-full bg-black/30 border border-white/10 text-slate-100 pl-4 pr-11 py-3 rounded-xl text-xs focus:outline-none focus:border-indigo-500 transition-all disabled:opacity-50"
+                    className="w-full bg-black/30 border border-white/10 text-yellow-100 pl-4 pr-11 py-3 rounded-xl text-xs focus:outline-none focus:border-indigo-500 transition-all disabled:opacity-50"
                   />
 
                   {/* Speaker icon for toggle auto voice response readout */}
@@ -423,7 +423,7 @@ Ask below, or click any suggestion chip to begin!`
                     className={`absolute right-3.5 p-1 rounded-md transition-all cursor-pointer hover:scale-105 active:scale-95 ${
                       voiceResponsesEnabled
                         ? 'text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 shadow-md shadow-indigo-500/5'
-                        : 'text-slate-500 hover:text-slate-400'
+                        : 'text-yellow-200/55 hover:text-yellow-200/70'
                     }`}
                     title={voiceResponsesEnabled ? "AI Voice response readout enabled" : "AI Voice response readout disabled"}
                   >
@@ -434,7 +434,7 @@ Ask below, or click any suggestion chip to begin!`
                 <button
                   type="submit"
                   disabled={!userQuery.trim() || loading}
-                  className="bg-indigo-600 hover:bg-indigo-500 text-white disabled:bg-slate-800 disabled:text-slate-500 p-2.5 px-6 rounded-xl text-xs font-bold transition-all flex items-center gap-2 shrink-0 cursor-pointer shadow-lg shadow-indigo-600/20 active:scale-95"
+                  className="bg-indigo-600 hover:bg-indigo-500 text-on-accent disabled:bg-slate-800 disabled:text-yellow-200/55 p-2.5 px-6 rounded-xl text-xs font-bold transition-all flex items-center gap-2 shrink-0 cursor-pointer shadow-lg shadow-indigo-600/20 active:scale-95"
                 >
                   <span>Consult</span>
                   <Send className="w-3.5 h-3.5 mt-0.5 text-indigo-250 shrink-0" />

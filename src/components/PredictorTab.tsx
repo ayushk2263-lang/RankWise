@@ -425,10 +425,10 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
             <Sparkles className="w-3.5 h-3.5" />
             <span>Dynamic Admission & Seat drift analyzer active</span>
           </div>
-          <h2 className="text-3xl font-extrabold text-white tracking-tight leading-tight">
+          <h2 className="text-3xl font-extrabold text-yellow-100 tracking-tight leading-tight">
             Trend-Aware Seat Allocation Predictor
           </h2>
-          <p className="text-sm text-slate-350 mt-2 leading-relaxed">
+          <p className="text-sm text-yellow-200/85 mt-2 leading-relaxed">
             Predicting matches using <strong className="text-indigo-300 font-mono">JoSAA Round 6 Closing Ranks</strong> for IITs and <strong className="text-indigo-300 font-mono">CSAB Special Round 3</strong> ranks for NITs & IIITs, incorporating the latest counselor trends and brand trade-offs.
           </p>
         </div>
@@ -439,7 +439,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
         {/* Parameters Form: 5 Columns */}
         <div className="lg:col-span-12 xl:col-span-5 backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-6 shadow-xl space-y-6">
           <div className="flex items-center justify-between border-b border-white/10 pb-4">
-            <h3 className="font-sans font-bold text-sm text-white flex items-center gap-2">
+            <h3 className="font-display font-bold text-sm text-yellow-100 flex items-center gap-2">
               <Layers className="w-4 h-4 text-indigo-400" />
               <span>Matching Parameters</span>
             </h3>
@@ -452,7 +452,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
               {user && (
                 <button 
                   onClick={handleApplyToDashboard}
-                  className="text-[11px] font-semibold text-indigo-350 hover:text-white transition-all bg-indigo-500/10 border border-indigo-500/30 px-2.5 py-1.5 rounded-xl cursor-pointer"
+                  className="text-[11px] font-semibold text-indigo-350 hover:text-on-accent transition-all bg-indigo-500/10 border border-indigo-500/30 px-2.5 py-1.5 rounded-xl cursor-pointer"
                 >
                   Sync with Account
                 </button>
@@ -463,7 +463,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
           <div className="space-y-4">
             {/* Exam Type Selector */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
+              <label className="block text-[11px] font-bold text-yellow-200/70 uppercase tracking-wider mb-2">
                 Predictor Channel
               </label>
               <div className="grid grid-cols-2 gap-2">
@@ -472,8 +472,8 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                   onClick={() => setExamType('JEE-Advanced')}
                   className={`py-2 px-3 rounded-xl text-xs font-bold transition-all border ${
                     examType === 'JEE-Advanced' 
-                      ? 'bg-indigo-600 text-white border-indigo-505 shadow-lg shadow-indigo-600/20' 
-                      : 'bg-white/5 text-slate-300 border-white/10 hover:bg-white/10'
+                      ? 'bg-indigo-600 text-on-accent border-indigo-505 shadow-lg shadow-indigo-600/20' 
+                      : 'bg-white/5 text-yellow-200/85 border-white/10 hover:bg-white/10'
                   }`}
                 >
                   JEE Advanced (IITs)
@@ -483,8 +483,8 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                   onClick={() => setExamType('JEE-Main')}
                   className={`py-2 px-3 rounded-xl text-xs font-bold transition-all border ${
                     examType === 'JEE-Main' 
-                      ? 'bg-indigo-600 text-white border-indigo-505 shadow-lg shadow-indigo-600/20' 
-                      : 'bg-white/5 text-slate-300 border-white/10 hover:bg-white/10'
+                      ? 'bg-indigo-600 text-on-accent border-indigo-505 shadow-lg shadow-indigo-600/20' 
+                      : 'bg-white/5 text-yellow-200/85 border-white/10 hover:bg-white/10'
                   }`}
                 >
                   JEE Main (NITs/IIITs)
@@ -495,7 +495,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
             {/* Rank input */}
             <div>
               <div className="flex justify-between items-center mb-1.5">
-                <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <label className="block text-[11px] font-bold text-yellow-200/70 uppercase tracking-wider">
                   {category === 'OPEN' ? 'All India (CRL) Rank' : `${category} Category Rank`}
                 </label>
                 <span className="text-[10px] text-indigo-400 font-semibold font-mono">
@@ -509,10 +509,10 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                   max="500000"
                   value={rank || ''}
                   onChange={(e) => setRank(Number(e.target.value))}
-                  className="w-full bg-white/5 border border-white/10 text-white rounded-xl pl-3 pr-10 py-2.5 font-mono text-sm focus:outline-none focus:border-indigo-500 transition-colors"
+                  className="w-full bg-white/5 border border-white/10 text-yellow-100 rounded-xl pl-3 pr-10 py-2.5 font-mono text-sm focus:outline-none focus:border-indigo-500 transition-colors"
                   placeholder="Enter rank..."
                 />
-                <div className="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-slate-400">
+                <div className="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-yellow-200/70">
                   <span className="text-[10px] font-bold font-mono">AIR</span>
                 </div>
               </div>
@@ -520,37 +520,37 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
 
             {/* Category Selector */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
+              <label className="block text-[11px] font-bold text-yellow-200/70 uppercase tracking-wider mb-2">
                 Admission Category
               </label>
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value as any)}
-                className="w-full bg-slate-900 border border-white/10 text-white rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors"
+                className="w-full bg-slate-900 border border-white/10 text-yellow-100 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors"
               >
                 {CATEGORIES.map(cat => (
-                  <option key={cat} value={cat} className="bg-slate-900 text-white">{cat}</option>
+                  <option key={cat} value={cat} className="bg-slate-900 text-yellow-100">{cat}</option>
                 ))}
               </select>
-              <p className="text-[10px] text-slate-405 mt-1.5 flex items-center gap-1.5">
-                <Info className="w-3.5 h-3.5 text-slate-500 shrink-0" />
+              <p className="text-[10px] text-yellow-200/70 mt-1.5 flex items-center gap-1.5">
+                <Info className="w-3.5 h-3.5 text-yellow-200/55 shrink-0" />
                 <span>Enter your respective Category Rank (not CRL) for matching accuracy.</span>
               </p>
             </div>
 
             {/* State of Eligibility */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
+              <label className="block text-[11px] font-bold text-yellow-200/70 uppercase tracking-wider mb-2">
                 Home State quota
               </label>
               <select
                 value={homeState}
                 onChange={(e) => setHomeState(e.target.value)}
                 disabled={examType === 'JEE-Advanced'}
-                className="w-full bg-[#080c16] border border-white/10 text-slate-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+                className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-200 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 {INDIAN_STATES.map(st => (
-                  <option key={st} value={st} className="bg-slate-900 text-white">{st}</option>
+                  <option key={st} value={st} className="bg-slate-900 text-yellow-100">{st}</option>
                 ))}
               </select>
               {examType === 'JEE-Advanced' ? (
@@ -566,7 +566,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
 
             {/* Gender Pool selection */}
             <div>
-              <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
+              <label className="block text-[11px] font-bold text-yellow-200/70 uppercase tracking-wider mb-2">
                 Gender Seat Pool
               </label>
               <div className="grid grid-cols-2 gap-2">
@@ -575,8 +575,8 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                   onClick={() => setGender('Gender-Neutral')}
                   className={`py-2 px-3 rounded-xl text-xs font-semibold transition-all border ${
                     gender === 'Gender-Neutral' 
-                      ? 'bg-white/10 text-white border-white/20 shadow-inner' 
-                      : 'bg-transparent text-slate-455 border-white/10 hover:border-white/20'
+                      ? 'bg-white/10 text-yellow-100 border-white/20 shadow-inner' 
+                      : 'bg-transparent text-yellow-200/70 border-white/10 hover:border-white/20'
                   }`}
                 >
                   Gender-Neutral
@@ -587,7 +587,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                   className={`py-2 px-3 rounded-xl text-xs font-semibold transition-all border ${
                     gender === 'Female-Only' 
                       ? 'bg-white/15 text-pink-400 border-white/20 shadow-inner' 
-                      : 'bg-transparent text-slate-455 border-white/10 hover:border-white/20'
+                      : 'bg-transparent text-yellow-200/70 border-white/10 hover:border-white/20'
                   }`}
                 >
                   Female-Only
@@ -598,7 +598,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
             {/* Counseling Cutoff Reference Year */}
             <div>
               <div className="flex justify-between items-center mb-1.5">
-                <label className="block text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+                <label className="block text-[11px] font-bold text-yellow-200/70 uppercase tracking-wider">
                   Cutoff Reference Year
                 </label>
                 <span className="text-[10px] text-indigo-400 font-bold font-mono">
@@ -608,14 +608,14 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
               <select
                 value={referenceYear}
                 onChange={(e) => setReferenceYear(Number(e.target.value))}
-                className="w-full bg-[#080c16] border border-white/10 text-white rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors"
+                className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-100 rounded-xl px-3 py-2.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors"
                 id="reference-year-select"
               >
-                <option value="2025" className="bg-slate-900 text-white">2025 (Latest Completed Year)</option>
-                <option value="2024" className="bg-slate-900 text-white">2024 (Previous Year)</option>
-                <option value="2023" className="bg-slate-900 text-white">2023 (Historical Round)</option>
-                <option value="2022" className="bg-slate-900 text-white">2022 (Historical Round)</option>
-                <option value="2021" className="bg-slate-900 text-white">2021 (Historical Round)</option>
+                <option value="2025" className="bg-slate-900 text-yellow-100">2025 (Latest Completed Year)</option>
+                <option value="2024" className="bg-slate-900 text-yellow-100">2024 (Previous Year)</option>
+                <option value="2023" className="bg-slate-900 text-yellow-100">2023 (Historical Round)</option>
+                <option value="2022" className="bg-slate-900 text-yellow-100">2022 (Historical Round)</option>
+                <option value="2021" className="bg-slate-900 text-yellow-100">2021 (Historical Round)</option>
               </select>
               <p className="text-[9px] text-indigo-405/80 mt-1.5 font-mono leading-normal">
                 * Matching utilizes {referenceYear} JoSAA Round 6 closing ranks for IITs and CSAB Special Round 3 for other colleges.
@@ -625,25 +625,25 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
 
           {/* Quick Informational Stats */}
           <div className="pt-4 border-t border-white/10 space-y-2">
-            <h4 className="text-[10px] font-bold uppercase text-slate-400 tracking-widest">
+            <h4 className="text-[10px] font-bold uppercase text-yellow-200/70 tracking-widest">
               Available College Pool ({examType === 'JEE-Advanced' ? 'Advanced' : 'Mains'})
             </h4>
             <div className="grid grid-cols-3 gap-2 text-center text-xs font-mono">
               <div className="bg-white/5 p-2 rounded-xl border border-white/10 text-center">
-                <span className="text-slate-405 block text-[9px]">IITs</span>
-                <span className="font-bold text-white">
+                <span className="text-yellow-200/70 block text-[9px]">IITs</span>
+                <span className="font-bold text-yellow-100">
                   {collegesData.filter(c => c.type === 'IIT' && c.admissionType === examType).length}
                 </span>
               </div>
               <div className="bg-white/5 p-2 rounded-xl border border-white/10 text-center">
-                <span className="text-slate-405 block text-[9px]">NITs</span>
-                <span className="font-bold text-white">
+                <span className="text-yellow-200/70 block text-[9px]">NITs</span>
+                <span className="font-bold text-yellow-100">
                   {collegesData.filter(c => c.type === 'NIT' && c.admissionType === examType).length}
                 </span>
               </div>
               <div className="bg-white/5 p-2 rounded-xl border border-white/10 text-center">
-                <span className="text-slate-405 block text-[9px]">IIITs</span>
-                <span className="font-bold text-white">
+                <span className="text-yellow-200/70 block text-[9px]">IIITs</span>
+                <span className="font-bold text-yellow-100">
                   {collegesData.filter(c => c.type === 'IIIT' && c.admissionType === examType).length}
                 </span>
               </div>
@@ -656,18 +656,18 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
           {/* Matched Panel Title & Download Report trigger */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl shadow-lg">
             <div>
-              <h3 className="text-base font-extrabold text-white flex items-center gap-2">
+              <h3 className="text-base font-extrabold text-yellow-100 flex items-center gap-2">
                 <Compass className="w-5 h-5 text-indigo-400" />
                 <span>Matching Recommendations Range</span>
               </h3>
-              <p className="text-[11px] text-slate-400 mt-0.5">
+              <p className="text-[11px] text-yellow-200/70 mt-0.5">
                 Analyzed and ranked based on JoSAA & CSAB admission cutoffs
               </p>
             </div>
             
             <button
               onClick={generatePdfReport}
-              className="inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all shadow-lg shadow-indigo-600/15 hover:shadow-indigo-600/25 active:scale-95 cursor-pointer self-start sm:self-center"
+              className="inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-500 text-on-accent text-xs font-bold px-4 py-2.5 rounded-xl transition-all shadow-lg shadow-indigo-600/15 hover:shadow-indigo-600/25 active:scale-95 cursor-pointer self-start sm:self-center"
             >
               <Download className="w-3.5 h-3.5" />
               <span>Download Report</span>
@@ -679,19 +679,19 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
             <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
               {/* Search Input */}
               <div className="relative w-full md:w-72">
-                <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+                <Search className="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 text-yellow-200/70" />
                 <input
                   type="text"
                   placeholder="Search colleges (e.g. 'IIT Bombay', 'NIT')..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-white/5 border border-white/10 text-slate-200 pl-9 pr-3 py-2.5 rounded-xl text-xs focus:outline-none focus:border-indigo-500 transition-all placeholder:text-slate-500"
+                  className="w-full bg-white/5 border border-white/10 text-yellow-200 pl-9 pr-3 py-2.5 rounded-xl text-xs focus:outline-none focus:border-indigo-500 transition-all placeholder:text-yellow-200/45"
                 />
               </div>
 
               {/* Institution Type filters */}
               <div className="flex bg-white/5 p-1 rounded-xl border border-white/10 gap-1 w-full md:w-auto overflow-x-auto">
-                <span className="text-[10px] text-slate-400 self-center px-2 font-bold uppercase tracking-wider hidden sm:inline">Institution:</span>
+                <span className="text-[10px] text-yellow-200/70 self-center px-2 font-bold uppercase tracking-wider hidden sm:inline">Institution:</span>
                 {[
                   { type: 'All', label: 'All', count: predictions.length },
                   { type: 'IIT', label: 'IITs', count: countIIT },
@@ -706,12 +706,12 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                     onClick={() => setCollegeTypeFilter(item.type as any)}
                     className={`flex-1 md:flex-none px-3 py-1.5 rounded-lg text-[11px] font-semibold transition-all flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap ${
                       collegeTypeFilter === item.type 
-                        ? 'bg-indigo-600 text-white font-bold shadow-lg shadow-indigo-600/20' 
-                        : 'text-slate-400 hover:text-slate-200 hover:bg-white/5'
+                        ? 'bg-indigo-600 text-on-accent font-bold shadow-lg shadow-indigo-600/20' 
+                        : 'text-yellow-200/70 hover:text-yellow-200 hover:bg-white/5'
                     }`}
                   >
                     <span>{item.label}</span>
-                    <span className="text-[9px] px-1 bg-black/30 text-slate-300 rounded font-mono">
+                    <span className="text-[9px] px-1 bg-black/30 text-yellow-200/85 rounded font-mono">
                       {item.count}
                     </span>
                   </button>
@@ -721,25 +721,25 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
 
             {/* Recommendation Tab filters */}
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between pt-3 border-t border-white/5 gap-2">
-              <span className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Prediction Bracket Filters:</span>
+              <span className="text-[10px] text-yellow-200/70 font-bold uppercase tracking-wider">Prediction Bracket Filters:</span>
               <div className="flex bg-white/5 p-1 rounded-xl border border-white/10 gap-1 w-full sm:w-auto overflow-x-auto">
                 {[
-                  { type: 'All', count: predictions.filter(p => collegeTypeFilter === 'All' || p.collegeType === collegeTypeFilter).length, color: 'text-white' },
+                  { type: 'All', count: predictions.filter(p => collegeTypeFilter === 'All' || p.collegeType === collegeTypeFilter).length, color: 'text-yellow-100' },
                   { type: 'Dream', count: countDream, color: 'text-pink-400' },
                   { type: 'Target', count: countTarget, color: 'text-indigo-400' },
-                  { type: 'Safe', count: countSafe, color: 'text-slate-300' }
+                  { type: 'Safe', count: countSafe, color: 'text-yellow-200/85' }
                 ].map(item => (
                   <button
                     key={item.type}
                     onClick={() => setFilterType(item.type as any)}
                     className={`flex-1 sm:flex-none px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                       filterType === item.type 
-                        ? 'bg-white/10 text-white font-bold border border-white/10 shadow-sm' 
-                        : 'text-slate-400 hover:text-slate-200'
+                        ? 'bg-white/10 text-yellow-100 font-bold border border-white/10 shadow-sm' 
+                        : 'text-yellow-200/70 hover:text-yellow-200'
                     }`}
                   >
                     <span className={item.color}>{item.type}</span>
-                    <span className="text-[10px] px-1.5 py-0.2 bg-black/30 text-slate-300 rounded font-mono">
+                    <span className="text-[10px] px-1.5 py-0.2 bg-black/30 text-yellow-200/85 rounded font-mono">
                       {item.count}
                     </span>
                   </button>
@@ -779,18 +779,18 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                       <div>
                         {/* College level, stats badge */}
                         <div className="flex flex-wrap items-center gap-2 mb-1.5 text-[10px]">
-                          <span className="font-bold uppercase tracking-wider text-slate-300 bg-white/5 px-1.5 py-0.5 rounded border border-white/10">
+                          <span className="font-bold uppercase tracking-wider text-yellow-200/85 bg-white/5 px-1.5 py-0.5 rounded border border-white/10">
                             {predicted.collegeType === 'Non-JoSAA' ? 'Non-JoSAA IIIT' : predicted.collegeType === 'JEE-Adv-Other' ? 'JEE-Adv (Other)' : predicted.collegeType}
                           </span>
-                          <span className="font-mono text-slate-400 flex items-center gap-1">
+                          <span className="font-mono text-yellow-200/70 flex items-center gap-1">
                             <MapPin className="w-2.5 h-2.5" />
                             {predicted.location}
                           </span>
-                          <span className="text-slate-550">•</span>
-                          <span className="text-slate-400 font-semibold font-mono">NIRF #{predicted.nirfRank}</span>
+                          <span className="text-yellow-200/55">•</span>
+                          <span className="text-yellow-200/70 font-semibold font-mono">NIRF #{predicted.nirfRank}</span>
                           {predicted.confidenceLevel && (
                             <>
-                              <span className="text-slate-550">•</span>
+                              <span className="text-yellow-200/55">•</span>
                               <span className={`px-1.5 py-0.5 rounded font-mono font-bold text-[9px] flex items-center gap-1 border ${
                                 predicted.confidenceLevel === 'Very High' 
                                   ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20' 
@@ -808,10 +808,10 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                         </div>
 
                         {/* College and branch name */}
-                        <h4 className="font-sans font-bold text-sm text-white group-hover:text-indigo-400 transition-colors">
+                        <h4 className="font-display font-bold text-sm text-yellow-100 group-hover:text-indigo-400 transition-colors">
                           {predicted.collegeShortName}
                         </h4>
-                        <p className="text-xs text-slate-350 font-medium">
+                        <p className="text-xs text-yellow-200/85 font-medium">
                           {predicted.branchName} <span className="text-indigo-400 font-bold font-mono text-[10px]/none bg-indigo-500/10 px-1.5 py-0.5 rounded border border-indigo-500/20 ml-1">{predicted.branchCode}</span>
                         </p>
                       </div>
@@ -822,7 +822,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                           <span className="text-[9px] text-indigo-400 block font-bold font-mono tracking-tight uppercase">
                             {predicted.cutoffYear || 2025} Cutoff ({predicted.counselingRound})
                           </span>
-                          <span className="font-mono text-xs font-bold text-white"># {predicted.closingRank2025}</span>
+                          <span className="font-mono text-xs font-bold text-yellow-100"># {predicted.closingRank2025}</span>
                         </div>
                         
                         <div className={`px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider ${
@@ -830,7 +830,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                             ? 'bg-pink-500/15 text-pink-400 border border-pink-500/20' 
                             : isTarget
                             ? 'bg-indigo-500/15 text-indigo-400 border border-indigo-500/20'
-                            : 'bg-slate-700/15 text-slate-300 border border-slate-700/20'
+                            : 'bg-slate-700/15 text-yellow-200/85 border border-slate-700/20'
                         }`}>
                           {predicted.recommendationType}
                         </div>
@@ -838,16 +838,16 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                     </div>                     {/* Stats strip */}
                     <div className="mt-4 pt-4 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-3 text-[10px] bg-white/[0.02] p-2.5 rounded-lg border border-white/5">
                       <div>
-                        <span className="text-slate-400 block uppercase font-mono">Counseling Channel</span>
+                        <span className="text-yellow-200/70 block uppercase font-mono">Counseling Channel</span>
                         <span className="font-semibold text-indigo-400 font-mono block">{predicted.quotaUsed} Quota • {predicted.counselingRound}</span>
                       </div>
                       <div>
-                        <span className="text-slate-400 block uppercase font-mono text-right sm:text-left">Avg Placements</span>
+                        <span className="text-yellow-200/70 block uppercase font-mono text-right sm:text-left">Avg Placements</span>
                         <span className="font-semibold text-indigo-400 font-mono block text-right sm:text-left">{predicted.placementAverage} LPA</span>
                       </div>
                       <div className="text-right sm:text-left">
-                        <span className="text-slate-400 block uppercase font-mono">Chance</span>
-                        <span className="font-semibold text-slate-200">
+                        <span className="text-yellow-200/70 block uppercase font-mono">Chance</span>
+                        <span className="font-semibold text-yellow-200">
                           {isDream ? 'Moderate (25-45%)' : isTarget ? 'High (80-95%)' : 'Guaranteed (100%)'}
                         </span>
                       </div>
@@ -856,7 +856,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                         <button
                           onClick={() => onTriggerCompare(predicted.collegeId, predicted.branchCode)}
                           title="Compare with other branch"
-                          className="p-1 px-2.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:text-indigo-400 text-slate-300 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
+                          className="p-1 px-2.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:text-indigo-400 text-yellow-200/85 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
                         >
                           <Shuffle className="w-2.5 h-2.5 text-indigo-400" />
                           <span>Compare</span>
@@ -868,7 +868,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                           className={`p-1 px-2.5 rounded-xl border text-[10px] flex items-center gap-1 transition-all cursor-pointer ${
                             shortlisted
                               ? 'bg-indigo-500/15 border-indigo-500/30 text-indigo-300 font-semibold shadow-inner'
-                              : 'bg-white/5 border border-white/10 text-slate-300 hover:text-white hover:bg-white/10'
+                              : 'bg-white/5 border border-white/10 text-yellow-200/85 hover:text-yellow-100 hover:bg-white/10'
                           }`}
                         >
                           {shortlisted ? (
@@ -878,7 +878,7 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                             </>
                           ) : (
                             <>
-                              <Bookmark className="w-2.5 h-2.5 text-slate-400" />
+                              <Bookmark className="w-2.5 h-2.5 text-yellow-200/70" />
                               <span>Shortlist</span>
                             </>
                           )}
@@ -893,8 +893,8 @@ export default function PredictorTab({ user, onUpdateUser, onTriggerCompare }: P
                 <div className="mx-auto w-10 h-10 bg-white/5 border border-white/10 rounded-full flex items-center justify-center animate-pulse">
                   <Layers className="w-5 h-5 text-indigo-400" />
                 </div>
-                <h4 className="font-bold text-sm text-white">No Predicted Program Matched</h4>
-                <p className="text-xs text-slate-400 max-w-sm mx-auto">
+                <h4 className="font-bold text-sm text-yellow-100">No Predicted Program Matched</h4>
+                <p className="text-xs text-yellow-200/70 max-w-sm mx-auto">
                   Based on JEE cutoffs, no IIT or NIT programs match your registered rank of <span className="font-mono text-indigo-400">#{rank}</span> for the {category} category. Adjust your category pool or try a slightly higher JEE Main choice bracket instead.
                 </p>
               </div>

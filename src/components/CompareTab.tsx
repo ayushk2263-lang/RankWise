@@ -325,13 +325,13 @@ function PlacementSparkline({ collegeId, branchCode, currentVal, metricType, col
       {/* Popover Custom Tooltip */}
       {hoveredIdx !== null ? (
         <div className={`absolute -top-7 left-1/2 -translate-x-1/2 backdrop-blur-md border px-2 py-0.5 rounded text-[9px] font-mono shadow-xl flex items-center gap-1.5 whitespace-nowrap z-50 ${scheme.bg}`}>
-          <span className="text-slate-405 font-bold">{points[hoveredIdx].year}:</span>
+          <span className="text-yellow-200/70 font-bold">{points[hoveredIdx].year}:</span>
           <span className={`font-extrabold ${scheme.text}`}>{points[hoveredIdx].value} LPA</span>
         </div>
       ) : (
-        <div className="flex justify-between items-center text-[8px] text-slate-500 font-mono px-1 border-t border-white/[0.02] pt-0.5 mt-0.5">
+        <div className="flex justify-between items-center text-[8px] text-yellow-200/55 font-mono px-1 border-t border-white/[0.02] pt-0.5 mt-0.5">
           <span>{rawData[0].year}</span>
-          <span className="text-[7.5px] uppercase tracking-wide text-slate-450">YoY Trend</span>
+          <span className="text-[7.5px] uppercase tracking-wide text-yellow-200/70">YoY Trend</span>
           <span>{rawData[rawData.length - 1].year}</span>
         </div>
       )}
@@ -527,11 +527,11 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
       {/* Header section */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h2 className="text-2xl font-extrabold text-white tracking-tight flex items-center gap-2">
+          <h2 className="text-2xl font-extrabold text-yellow-100 tracking-tight flex items-center gap-2">
             <Shuffle className="w-6 h-6 text-indigo-400 animate-pulse animate-duration-1000" />
             <span>Interactive Multi-College Comparison Matrix</span>
           </h2>
-          <p className="text-xs text-slate-400 mt-1">
+          <p className="text-xs text-yellow-200/70 mt-1">
             Perform high-fidelity evaluation across campus facilities, class mentoring densities, and branch placement discrepancies.
           </p>
         </div>
@@ -542,7 +542,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
           className={`px-4 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-2 cursor-pointer border ${
             showCollege3
               ? 'bg-rose-500/15 text-rose-300 border-rose-500/30 hover:bg-rose-500/25'
-              : 'bg-indigo-600 hover:bg-indigo-500 text-white border-transparent shadow-lg shadow-indigo-600/15'
+              : 'bg-indigo-600 hover:bg-indigo-500 text-on-accent border-transparent shadow-lg shadow-indigo-600/15'
           }`}
         >
           <ArrowRightLeft className="w-3.5 h-3.5" />
@@ -564,7 +564,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
               className={`backdrop-blur-md bg-white/5 border ${themeBorderColor} rounded-2xl p-5 space-y-4 shadow-xl relative overflow-hidden transition-all duration-300`}
             >
               <div className="flex bg-black/40 rounded-xl border border-white/5 p-1 flex-wrap gap-2 items-center justify-between">
-                <span className="text-[10px] uppercase font-mono font-bold text-slate-400 px-2">{slot.label}</span>
+                <span className="text-[10px] uppercase font-mono font-bold text-yellow-200/70 px-2">{slot.label}</span>
                 <span className="text-[9px] font-bold text-indigo-300 bg-indigo-500/10 px-2 py-0.5 rounded border border-indigo-500/20 uppercase font-mono">
                   {slot.college.type}
                 </span>
@@ -573,31 +573,31 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
               {/* Selection Controls */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                 <div>
-                  <label className="block text-[9px] uppercase font-bold text-slate-400 tracking-wider mb-1 font-mono">
+                  <label className="block text-[9px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1 font-mono">
                     Institution
                   </label>
                   <select
                     value={slot.collegeId}
                     onChange={(e) => slot.setCollegeId(e.target.value)}
-                    className="w-full bg-black/50 border border-white/10 text-slate-100 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+                    className="w-full bg-black/50 border border-white/10 text-yellow-100 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
                   >
                     {collegesData.map(c => (
-                      <option key={c.id} className="bg-[#0f172a] text-slate-200" value={c.id}>{c.shortName}</option>
+                      <option key={c.id} className="bg-[var(--surface-card)] text-yellow-200" value={c.id}>{c.shortName}</option>
                     ))}
                   </select>
                 </div>
 
                 <div>
-                  <label className="block text-[9px] uppercase font-bold text-slate-400 tracking-wider mb-1 font-mono">
+                  <label className="block text-[9px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1 font-mono">
                     Specialization
                   </label>
                   <select
                     value={slot.branchCode}
                     onChange={(e) => slot.setBranchCode(e.target.value)}
-                    className="w-full bg-black/50 border border-white/10 text-slate-100 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+                    className="w-full bg-black/50 border border-white/10 text-yellow-100 rounded-lg px-2 py-1.5 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
                   >
                     {slot.college.branches.map(b => (
-                      <option key={b.code} className="bg-[#0f172a] text-slate-200" value={b.code}>{b.code} - {b.name.split('(')[0]}</option>
+                      <option key={b.code} className="bg-[var(--surface-card)] text-yellow-200" value={b.code}>{b.code} - {b.name.split('(')[0]}</option>
                     ))}
                   </select>
                 </div>
@@ -605,7 +605,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Summary metadata visual */}
               <div className="border-t border-white/5 pt-3 text-center">
-                <h3 className="font-sans font-bold text-white text-sm line-clamp-1">
+                <h3 className="font-display font-bold text-yellow-100 text-sm line-clamp-1">
                   {slot.college.name}
                 </h3>
                 <p className="text-[11px] text-indigo-400 font-medium font-mono mt-0.5 line-clamp-1">
@@ -622,17 +622,17 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
         <div className="overflow-x-auto">
           <table className="w-full min-w-[700px] border-collapse text-xs table-fixed">
             <thead>
-              <tr className="bg-black/50 text-slate-300 border-b border-white/10">
+              <tr className="bg-black/50 text-yellow-200/85 border-b border-white/10">
                 <th className="p-4 text-left font-bold uppercase tracking-wider w-[240px] font-sans">Evaluation Metric / Dimension</th>
                 {activeColleges.map((slot) => (
                   <th key={slot.index} className="p-4 text-center font-bold uppercase tracking-wider text-indigo-300 font-sans border-l border-white/5">
-                    {slot.college.shortName} <div className="text-[10px] text-slate-400 font-mono mt-0.5 font-normal">({slot.branch?.code})</div>
+                    {slot.college.shortName} <div className="text-[10px] text-yellow-200/70 font-mono mt-0.5 font-normal">({slot.branch?.code})</div>
                   </th>
                 ))}
               </tr>
             </thead>
             
-            <tbody className="divide-y divide-white/5 text-slate-300">
+            <tbody className="divide-y divide-white/5 text-yellow-200/85">
               {/* BRAND WEIGHT & BASICS CATEGORY */}
               <tr className="bg-white/[0.02]">
                 <td colSpan={showCollege3 ? 4 : 3} className="px-4 py-2 font-mono text-[9px] uppercase tracking-wider text-indigo-400 font-extrabold">
@@ -642,7 +642,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* NIRF Rank row */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Trophy className="w-3.5 h-3.5 text-indigo-400" />
                   <span>NIRF Engineering Rank</span>
                 </td>
@@ -666,7 +666,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Admission Type */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <GraduationCap className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Entrance Channel</span>
                 </td>
@@ -679,12 +679,12 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Established Year */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Landmark className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Established Year</span>
                 </td>
                 {activeColleges.map((slot) => (
-                  <td key={slot.index} className="p-4 text-center font-mono text-slate-400 border-l border-white/5">
+                  <td key={slot.index} className="p-4 text-center font-mono text-yellow-200/70 border-l border-white/5">
                     {slot.college.established}
                   </td>
                 ))}
@@ -692,15 +692,15 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* 2025 Closing Cutoff */}
               <tr>
-                <td className="p-4 font-semibold text-slate-100 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-100 flex items-center gap-2">
                   <ArrowRightLeft className="w-3.5 h-3.5 text-indigo-400" />
                   <div>
                     <span className="block">2025 Closing Cutoff</span>
-                    <span className="text-[9px] text-slate-400 font-normal">OPEN / Gender-Neutral</span>
+                    <span className="text-[9px] text-yellow-200/70 font-normal">OPEN / Gender-Neutral</span>
                   </div>
                 </td>
                 {activeColleges.map((slot) => (
-                  <td key={slot.index} className="p-4 text-center font-mono font-bold text-slate-200 bg-black/20 border-l border-white/5">
+                  <td key={slot.index} className="p-4 text-center font-mono font-bold text-yellow-200 bg-black/20 border-l border-white/5">
                     {slot.cutoff ? `# ${slot.cutoff}` : 'N/A: Special Quota / HS'}
                   </td>
                 ))}
@@ -716,11 +716,11 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Branch Average Salary */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <BadgeIndianRupee className="w-3.5 h-3.5 text-emerald-400 animate-pulse" />
                   <div>
                     <span className="block">Branch Average CTC</span>
-                    <span className="text-[9px] text-slate-400 font-sans font-normal">High fidelity branch data</span>
+                    <span className="text-[9px] text-yellow-200/70 font-sans font-normal">High fidelity branch data</span>
                   </div>
                 </td>
                 {activeColleges.map((slot) => {
@@ -729,7 +729,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
                   return (
                     <td 
                       key={slot.index} 
-                      className={`p-4 text-center border-l border-white/5 relative overflow-visible ${isBest ? 'bg-emerald-500/10 text-emerald-300 font-bold' : 'text-slate-300'}`}
+                      className={`p-4 text-center border-l border-white/5 relative overflow-visible ${isBest ? 'bg-emerald-500/10 text-emerald-300 font-bold' : 'text-yellow-200/85'}`}
                     >
                       <div className="font-mono text-base">{slot.placements.average} LPA</div>
                       {isBest && (
@@ -753,7 +753,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Branch Highest Salary */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <BadgeIndianRupee className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Branch Highest Record</span>
                 </td>
@@ -763,7 +763,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
                   return (
                     <td 
                       key={slot.index} 
-                      className={`p-4 text-center font-mono border-l border-white/5 relative overflow-visible ${isBest ? 'text-indigo-300 font-bold bg-indigo-500/5' : 'text-slate-400'}`}
+                      className={`p-4 text-center font-mono border-l border-white/5 relative overflow-visible ${isBest ? 'text-indigo-300 font-bold bg-indigo-500/5' : 'text-yellow-200/70'}`}
                     >
                       <div>{slot.placements.highest} LPA</div>
                       {isBest && <span className="text-[8px] text-indigo-400 font-bold block mt-0.5">🔥 Top Peak</span>}
@@ -783,7 +783,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Branch Median Salary */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <BadgeIndianRupee className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Specialization Median CTC</span>
                 </td>
@@ -793,7 +793,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
                   return (
                     <td 
                       key={slot.index} 
-                      className={`p-4 text-center font-mono border-l border-white/5 relative overflow-visible ${isBest ? 'text-indigo-300 font-semibold' : 'text-slate-400'}`}
+                      className={`p-4 text-center font-mono border-l border-white/5 relative overflow-visible ${isBest ? 'text-indigo-300 font-semibold' : 'text-yellow-200/70'}`}
                     >
                       <div>{slot.placements.median} LPA</div>
                       {isBest && <span className="text-[8px] text-indigo-400 font-semibold block mt-0.5">⭐ Median Lead</span>}
@@ -813,20 +813,20 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Overall / Branch Placement Success Rate */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Placement Clearance Rate</span>
                 </td>
                 {activeColleges.map((slot) => (
                   <td key={slot.index} className="p-4 text-center border-l border-white/5">
-                    <div className="font-semibold text-slate-200">{slot.extra.placementRate}</div>
+                    <div className="font-semibold text-yellow-200">{slot.extra.placementRate}</div>
                   </td>
                 ))}
               </tr>
 
               {/* Corporate Recruiters */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Star className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Key Recruiters in this Stream</span>
                 </td>
@@ -834,7 +834,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
                   <td key={slot.index} className="p-4 border-l border-white/5">
                     <div className="flex flex-wrap justify-center gap-1">
                       {slot.placements.recruiters?.slice(0, 4).map(r => (
-                        <span key={r} className="text-[9px] bg-white/5 border border-white/10 px-1.5 py-0.5 rounded text-slate-300 font-medium">
+                        <span key={r} className="text-[9px] bg-white/5 border border-white/10 px-1.5 py-0.5 rounded text-yellow-200/85 font-medium">
                           {r}
                         </span>
                       ))}
@@ -853,11 +853,11 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Faculty-to-Student Ratio */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Building className="w-3.5 h-3.5 text-indigo-400" />
                   <div>
                     <span className="block">Faculty-to-Student Ratio</span>
-                    <span className="text-[9px] text-slate-400 font-normal">Fewer students per teacher is optimal</span>
+                    <span className="text-[9px] text-yellow-200/70 font-normal">Fewer students per teacher is optimal</span>
                   </div>
                 </td>
                 {activeColleges.map((slot) => {
@@ -866,7 +866,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
                   return (
                     <td 
                       key={slot.index} 
-                      className={`p-4 text-center border-l border-white/5 ${isBest ? 'bg-violet-500/10 text-violet-300 font-bold' : 'text-slate-300'}`}
+                      className={`p-4 text-center border-l border-white/5 ${isBest ? 'bg-violet-500/10 text-violet-300 font-bold' : 'text-yellow-200/85'}`}
                     >
                       <div className="font-mono text-sm">{slot.extra.facultyRatio}</div>
                       {isBest && (
@@ -881,12 +881,12 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Faculty Quality Overview */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Info className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Mentorship & Faculty Caliber</span>
                 </td>
                 {activeColleges.map((slot) => (
-                  <td key={slot.index} className="p-4 text-center border-l border-white/5 text-slate-400 text-[11px] leading-relaxed">
+                  <td key={slot.index} className="p-4 text-center border-l border-white/5 text-yellow-200/70 text-[11px] leading-relaxed">
                     {slot.extra.facultyRatioComment}
                   </td>
                 ))}
@@ -902,7 +902,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Campus Size Area */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Building className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Land Acreage Size</span>
                 </td>
@@ -912,7 +912,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
                   return (
                     <td 
                       key={slot.index} 
-                      className={`p-4 text-center font-mono border-l border-white/5 ${isBest ? 'text-indigo-300 bg-indigo-500/5 font-bold' : 'text-slate-300'}`}
+                      className={`p-4 text-center font-mono border-l border-white/5 ${isBest ? 'text-indigo-300 bg-indigo-500/5 font-bold' : 'text-yellow-200/85'}`}
                     >
                       <div>{slot.college.campusArea}</div>
                       {isBest && <span className="text-[8px] text-indigo-400 font-bold block mt-0.5">🌿 Sprawling Land</span>}
@@ -923,12 +923,12 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Research Facilities */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Landmark className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Advanced Research Labs</span>
                 </td>
                 {activeColleges.map((slot) => (
-                  <td key={slot.index} className="p-4 text-left border-l border-white/5 text-slate-300 text-[10.5px] leading-relaxed">
+                  <td key={slot.index} className="p-4 text-left border-l border-white/5 text-yellow-200/85 text-[10.5px] leading-relaxed">
                     {slot.extra.researchLabs}
                   </td>
                 ))}
@@ -936,12 +936,12 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Residential Hostels */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Building className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Hostels & Welfare Hub</span>
                 </td>
                 {activeColleges.map((slot) => (
-                  <td key={slot.index} className="p-4 text-left border-l border-white/5 text-slate-400 text-[10.5px] leading-relaxed">
+                  <td key={slot.index} className="p-4 text-left border-l border-white/5 text-yellow-200/70 text-[10.5px] leading-relaxed">
                     {slot.extra.hostelInfrastructure}
                   </td>
                 ))}
@@ -949,12 +949,12 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Sports Facilities */}
               <tr>
-                <td className="p-4 font-semibold text-slate-200 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-200 flex items-center gap-2">
                   <Star className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Sports & Leisure Infrastructure</span>
                 </td>
                 {activeColleges.map((slot) => (
-                  <td key={slot.index} className="p-4 text-left border-l border-white/5 text-slate-400 text-[10.5px] leading-relaxed">
+                  <td key={slot.index} className="p-4 text-left border-l border-white/5 text-yellow-200/70 text-[10.5px] leading-relaxed">
                     {slot.extra.sportsFacilities}
                   </td>
                 ))}
@@ -962,7 +962,7 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
 
               {/* Comprehensive Infrastructure Rating */}
               <tr>
-                <td className="p-4 font-semibold text-slate-100 flex items-center gap-2">
+                <td className="p-4 font-semibold text-yellow-100 flex items-center gap-2">
                   <Building className="w-3.5 h-3.5 text-indigo-400" />
                   <span>Infrastructure Rating</span>
                 </td>
@@ -995,12 +995,12 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
       <div className="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-2xl backdrop-blur-md space-y-4">
         <div className="flex items-center gap-2">
           <Sparkles className="w-5 h-5 text-indigo-400 shrink-0" />
-          <h3 className="text-sm font-extrabold text-white uppercase tracking-wider">
+          <h3 className="text-sm font-extrabold text-yellow-100 uppercase tracking-wider">
             Critical Discrepancy & structural Gap Desk
           </h3>
         </div>
         
-        <p className="text-xs text-slate-400 leading-relaxed">
+        <p className="text-xs text-yellow-200/70 leading-relaxed">
           AI analysis mapping structural contrasts between your selected channels. Evaluate these critical gaps before finalizing choice locks.
         </p>
 
@@ -1014,14 +1014,14 @@ export default function CompareTab({ comparePreset, onClearPreset }: CompareTabP
               <div key={index} className="p-4 rounded-xl bg-black/30 border border-white/5 flex flex-col justify-between space-y-3">
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wide truncate">
+                    <span className="text-[10px] uppercase font-bold text-yellow-200/70 tracking-wide truncate">
                       {item.type}
                     </span>
                     <span className={`text-[8px] font-mono uppercase font-bold px-1.5 py-0.5 rounded border ${statusBadge}`}>
                       {item.severity} contrast
                     </span>
                   </div>
-                  <p className="text-[11px] text-slate-300 leading-relaxed font-sans">
+                  <p className="text-[11px] text-yellow-200/85 leading-relaxed font-sans">
                     {item.desc}
                   </p>
                 </div>

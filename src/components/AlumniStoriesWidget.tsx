@@ -103,7 +103,7 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
   }, [collegeId, selectedBranch]);
 
   return (
-    <div className="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-5 shadow-xl space-y-4 font-sans text-slate-300">
+    <div className="backdrop-blur-md bg-white/5 border border-white/10 rounded-2xl p-5 shadow-xl space-y-4 font-sans text-yellow-200/85">
       {/* Header element */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 border-b border-white/10 pb-3">
         <div className="flex items-center gap-2">
@@ -111,13 +111,13 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
             <Compass className="w-4 h-4 text-indigo-400" />
           </div>
           <div>
-            <h3 className="font-sans font-bold text-sm text-white">Alumni Career Trajectories</h3>
-            <p className="text-[10px] text-slate-400">Qualitative outcomes beyond packages & recruiter logos.</p>
+            <h3 className="font-display font-bold text-sm text-yellow-100">Alumni Career Trajectories</h3>
+            <p className="text-[10px] text-yellow-200/70">Qualitative outcomes beyond packages & recruiter logos.</p>
           </div>
         </div>
 
         {sourceInfo && (
-          <span className="text-[8px] uppercase tracking-wider font-mono font-bold bg-white/5 border border-white/10 text-slate-400 px-2 py-0.5 rounded-full">
+          <span className="text-[8px] uppercase tracking-wider font-mono font-bold bg-white/5 border border-white/10 text-yellow-200/70 px-2 py-0.5 rounded-full">
             {sourceInfo}
           </span>
         )}
@@ -125,7 +125,7 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
 
       {/* Dynamic Branch filter buttons */}
       <div className="space-y-1.5">
-        <span className="text-[10px] text-slate-400 uppercase tracking-wider block font-medium">Select Academic Division:</span>
+        <span className="text-[10px] text-yellow-200/70 uppercase tracking-wider block font-medium">Select Academic Division:</span>
         <div className="flex flex-wrap gap-1.5">
           {(availableBranches.length > 0 ? availableBranches : [{ code: 'CSE', name: 'Computer Science' }]).slice(0, 4).map((b) => (
             <button
@@ -134,7 +134,7 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
               className={`text-[10.5px] font-medium py-1 px-2.5 rounded-lg border transition-all cursor-pointer ${
                 selectedBranch === b.code
                   ? 'bg-indigo-500/10 border-indigo-500/30 text-indigo-300 font-bold'
-                  : 'bg-white/5 border-white/5 text-slate-400 hover:text-slate-300 hover:bg-white/10'
+                  : 'bg-white/5 border-white/5 text-yellow-200/70 hover:text-yellow-200/85 hover:bg-white/10'
               }`}
             >
               {b.code}
@@ -147,7 +147,7 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
       {loading ? (
         <div className="py-8 flex flex-col items-center justify-center gap-2 bg-black/20 border border-white/5 rounded-xl">
           <Loader2 className="w-5 h-5 text-indigo-400 animate-spin" />
-          <span className="text-[10.5px] text-slate-450 font-mono">Synthesizing alumni pathways...</span>
+          <span className="text-[10.5px] text-yellow-200/70 font-mono">Synthesizing alumni pathways...</span>
         </div>
       ) : (
         <div className="space-y-4">
@@ -159,28 +159,28 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
               {/* Profile header */}
               <div className="flex items-start justify-between gap-1 border-b border-white/5 pb-2">
                 <div>
-                  <h4 className="font-bold text-xs text-white">{story.name}</h4>
+                  <h4 className="font-bold text-xs text-yellow-100">{story.name}</h4>
                   <p className="text-[10px] text-indigo-400 font-medium font-mono">{story.role}</p>
                 </div>
-                <span className="text-[9px] font-bold font-mono text-slate-450 bg-white/5 px-2 py-0.5 rounded border border-white/5 whitespace-nowrap">
+                <span className="text-[9px] font-bold font-mono text-yellow-200/70 bg-white/5 px-2 py-0.5 rounded border border-white/5 whitespace-nowrap">
                   {story.year}
                 </span>
               </div>
 
               {/* Trajectory */}
               <div className="space-y-1 text-xs">
-                <span className="text-[9px] text-slate-500 uppercase font-bold tracking-wider font-mono flex items-center gap-1">
+                <span className="text-[9px] text-yellow-200/55 uppercase font-bold tracking-wider font-mono flex items-center gap-1">
                   <Briefcase className="w-3 h-3 text-indigo-400" />
                   Career Evolution Pathway
                 </span>
-                <p className="text-slate-300 text-[11px] leading-relaxed pl-4 border-l border-white/5">
+                <p className="text-yellow-200/85 text-[11px] leading-relaxed pl-4 border-l border-white/5">
                   {story.trajectory}
                 </p>
               </div>
 
               {/* Achievement highlight */}
               <div className="space-y-1 text-xs">
-                <span className="text-[9px] text-slate-500 uppercase font-bold tracking-wider font-mono flex items-center gap-1">
+                <span className="text-[9px] text-yellow-200/55 uppercase font-bold tracking-wider font-mono flex items-center gap-1">
                   <Award className="w-3 h-3 text-emerald-400" />
                   Selected Milestone / Contribution
                 </span>
@@ -192,11 +192,11 @@ export default function AlumniStoriesWidget({ collegeId, collegeName, branches }
 
               {/* Core Qualitative Advice */}
               <div className="space-y-1 text-xs bg-indigo-950/10 border border-indigo-900/20 p-3 rounded-lg">
-                <span className="text-[9px] text-slate-400 font-bold uppercase tracking-wider font-mono flex items-center gap-1">
+                <span className="text-[9px] text-yellow-200/70 font-bold uppercase tracking-wider font-mono flex items-center gap-1">
                   <Lightbulb className="w-3.5 h-3.5 text-amber-400" />
                   Qualitative Advice to Aspirants
                 </span>
-                <p className="text-slate-300 text-[10.5px] leading-relaxed italic mt-1 font-sans">
+                <p className="text-yellow-200/85 text-[10.5px] leading-relaxed italic mt-1 font-sans">
                   "{story.qualitativeAdvice}"
                 </p>
               </div>

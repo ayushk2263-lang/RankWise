@@ -95,11 +95,11 @@ export default function AnalyticsTab() {
     <div className="space-y-8 animate-fade-in">
       <div className="flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">
         <div>
-          <h2 className="text-2xl font-extrabold text-white tracking-tight flex items-center gap-2">
+          <h2 className="text-2xl font-extrabold text-yellow-100 tracking-tight flex items-center gap-2">
             <ChartIcon className="w-6 h-6 text-indigo-400" />
             <span>JoSAA 5-Year Cutoff Analytics</span>
           </h2>
-          <p className="text-xs text-slate-400 mt-1">
+          <p className="text-xs text-yellow-200/70 mt-1">
             Compare year-on-year volatility and seat allocation drops for premium branches.
           </p>
         </div>
@@ -109,69 +109,69 @@ export default function AnalyticsTab() {
       <div className="backdrop-blur-md bg-white/5 border border-white/10 p-6 rounded-2xl grid grid-cols-1 md:grid-cols-5 gap-4">
         {/* College Choice */}
         <div>
-          <label className="block text-[10px] uppercase font-bold text-slate-405 tracking-wider mb-1.5">
+          <label className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1.5">
             College
           </label>
           <select
             value={selectedCollegeId}
             onChange={(e) => setSelectedCollegeId(e.target.value)}
-            className="w-full bg-[#080c16] border border-white/10 text-slate-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+            className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
           >
             {collegesData.map(c => (
-              <option key={c.id} value={c.id} className="bg-slate-900 text-white">{c.shortName} ({c.type})</option>
+              <option key={c.id} value={c.id} className="bg-slate-900 text-yellow-100">{c.shortName} ({c.type})</option>
             ))}
           </select>
         </div>
 
         {/* Branch Choice */}
         <div>
-          <label className="block text-[10px] uppercase font-bold text-slate-405 tracking-wider mb-1.5">
+          <label className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1.5">
             Specialization Branch
           </label>
           <select
             value={selectedBranchCode}
             onChange={(e) => setSelectedBranchCode(e.target.value)}
-            className="w-full bg-[#080c16] border border-white/10 text-slate-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+            className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
           >
             {college.branches.map(b => (
-              <option key={b.code} value={b.code} className="bg-slate-900 text-white">{b.name} ({b.code})</option>
+              <option key={b.code} value={b.code} className="bg-slate-900 text-yellow-100">{b.name} ({b.code})</option>
             ))}
           </select>
         </div>
 
         {/* Reservation Category */}
         <div>
-          <label className="block text-[10px] uppercase font-bold text-slate-405 tracking-wider mb-1.5">
+          <label className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1.5">
             Category
           </label>
           <select
             value={category}
             onChange={(e) => setCategory(e.target.value as any)}
-            className="w-full bg-[#080c16] border border-white/10 text-slate-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+            className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
           >
             {CATEGORIES.map(cat => (
-              <option key={cat} value={cat} className="bg-slate-900 text-white">{cat}</option>
+              <option key={cat} value={cat} className="bg-slate-900 text-yellow-100">{cat}</option>
             ))}
           </select>
         </div>
 
         {/* Quota Category */}
         <div>
-          <label className="block text-[10px] uppercase font-bold text-slate-405 tracking-wider mb-1.5">
+          <label className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1.5">
             Seat Quota
           </label>
           <select
             value={quota}
             onChange={(e) => setQuota(e.target.value as any)}
             disabled={college.type === 'IIT'}
-            className="w-full bg-[#080c16] border border-white/10 text-slate-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
           >
             {college.type === 'IIT' ? (
-              <option value="AI" className="bg-slate-900 text-white">AI (All India)</option>
+              <option value="AI" className="bg-slate-900 text-yellow-100">AI (All India)</option>
             ) : (
               <>
-                <option value="OS" className="bg-slate-900 text-white">OS (Other State)</option>
-                <option value="HS" className="bg-slate-900 text-white">HS (Home State)</option>
+                <option value="OS" className="bg-slate-900 text-yellow-100">OS (Other State)</option>
+                <option value="HS" className="bg-slate-900 text-yellow-100">HS (Home State)</option>
               </>
             )}
           </select>
@@ -179,16 +179,16 @@ export default function AnalyticsTab() {
 
         {/* Gender Selection */}
         <div>
-          <label className="block text-[10px] uppercase font-bold text-slate-405 tracking-wider mb-1.5">
+          <label className="block text-[10px] uppercase font-bold text-yellow-200/70 tracking-wider mb-1.5">
             Gender Pool
           </label>
           <select
             value={gender}
             onChange={(e) => setGender(e.target.value as any)}
-            className="w-full bg-[#080c16] border border-white/10 text-slate-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
+            className="w-full bg-[var(--surface-input)] border border-white/10 text-yellow-100 rounded-xl px-2.5 py-2 text-xs focus:outline-none focus:border-indigo-500 transition-colors cursor-pointer"
           >
-            <option value="Gender-Neutral" className="bg-slate-900 text-white">Gender-Neutral</option>
-            <option value="Female-Only" className="bg-slate-900 text-white">Female-Only</option>
+            <option value="Gender-Neutral" className="bg-slate-900 text-yellow-100">Gender-Neutral</option>
+            <option value="Female-Only" className="bg-slate-900 text-yellow-100">Female-Only</option>
           </select>
         </div>
       </div>
@@ -200,10 +200,10 @@ export default function AnalyticsTab() {
           <div>
             <div className="flex justify-between items-center mb-4 pb-4 border-b border-white/10">
               <div>
-                <h3 className="font-sans font-bold text-sm text-slate-200">
-                  {college.shortName} <span className="text-slate-500">•</span> {branch ? branch.name : ""}
+                <h3 className="font-display font-bold text-sm text-yellow-200">
+                  {college.shortName} <span className="text-yellow-200/55">•</span> {branch ? branch.name : ""}
                 </h3>
-                <span className="text-slate-400 text-[10px] tracking-wide font-mono uppercase">
+                <span className="text-yellow-200/70 text-[10px] tracking-wide font-mono uppercase">
                   Closing & Opening Rank Trajectory ({category} - {quota} - {gender})
                 </span>
               </div>
@@ -220,16 +220,16 @@ export default function AnalyticsTab() {
                     <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.06)" />
                     <XAxis 
                       dataKey="year" 
-                      stroke="#94a3b8" 
+                      stroke="#e5d68a" 
                       tickLine={false}
                     />
                     <YAxis 
-                      stroke="#94a3b8" 
+                      stroke="#e5d68a" 
                       tickLine={false}
                       domain={['auto', 'auto']}
                     />
                     <Tooltip 
-                      contentStyle={{ backgroundColor: '#0b0f19', borderColor: 'rgba(255, 255, 255, 0.12)', borderRadius: '12px', backdropFilter: 'blur(8px)' }}
+                      contentStyle={{ backgroundColor: 'var(--surface-card)', borderColor: 'rgba(255, 255, 255, 0.12)', borderRadius: '12px', backdropFilter: 'blur(8px)' }}
                       labelStyle={{ fontWeight: 'bold', color: '#818cf8' }}
                     />
                     <Legend wrapperStyle={{ paddingTop: '10px' }} />
@@ -252,16 +252,16 @@ export default function AnalyticsTab() {
                   </LineChart>
                 </ResponsiveContainer>
               ) : (
-                <div className="h-full flex flex-col items-center justify-center text-slate-450 gap-2">
-                  <AlertCircle className="w-8 h-8 text-slate-650" />
+                <div className="h-full flex flex-col items-center justify-center text-yellow-200/70 gap-2">
+                  <AlertCircle className="w-8 h-8 text-yellow-200/55" />
                   <span>No cutoff data matches the selected configuration filters.</span>
                 </div>
               )}
             </div>
           </div>
 
-          <p className="text-[10px] text-slate-500 mt-4 leading-relaxed flex items-center gap-1.5 border-t border-slate-850 pt-2">
-            <Info className="w-3.5 h-3.5 text-slate-450 text-emerald-400 shrink-0" />
+          <p className="text-[10px] text-yellow-200/55 mt-4 leading-relaxed flex items-center gap-1.5 border-t border-slate-850 pt-2">
+            <Info className="w-3.5 h-3.5 text-yellow-200/70 text-emerald-400 shrink-0" />
             <span>A decreasing closing rank line signifies increasing competition (higher demand) for this institute's branch.</span>
           </p>
         </div>
@@ -270,7 +270,7 @@ export default function AnalyticsTab() {
           {/* Trend Analysis Card */}
           <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 shadow-xl">
             <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-2">
-              <h4 className="text-xs uppercase font-extrabold text-slate-200 tracking-wider">
+              <h4 className="text-xs uppercase font-extrabold text-yellow-200 tracking-wider">
                 Historical Trend Engine
               </h4>
               <span className="text-[9px] bg-emerald-500/15 text-emerald-400 font-semibold px-2 py-0.5 rounded-full uppercase border border-emerald-500/30">
@@ -282,7 +282,7 @@ export default function AnalyticsTab() {
               <div className="space-y-4">
                 {/* Trend Direction Badge */}
                 <div className="p-3 bg-black/40 border border-white/5 rounded-xl text-center">
-                  <span className="text-[10px] text-slate-400 block font-mono">Cutoff Trend Direction</span>
+                  <span className="text-[10px] text-yellow-200/70 block font-mono">Cutoff Trend Direction</span>
                   <div className={`text-sm font-bold mt-1 ${
                     trendSummary.trendDirection === 'Upward (Easier)' 
                       ? 'text-emerald-400' 
@@ -293,7 +293,7 @@ export default function AnalyticsTab() {
                     {trendSummary.trendDirection}
                   </div>
                   <div className="mt-1.5 flex justify-center items-center gap-1">
-                    <span className="text-[9px] text-slate-400">Volatility:</span>
+                    <span className="text-[9px] text-yellow-200/70">Volatility:</span>
                     <span className={`text-[9.5px] font-mono font-bold px-1.5 py-0.2 rounded ${
                       trendSummary.volatility === 'High' 
                         ? 'text-red-400 bg-red-500/10' 
@@ -311,8 +311,8 @@ export default function AnalyticsTab() {
                   {/* Weighted Recent Average */}
                   <div className="bg-black/30 p-2.5 rounded-xl border border-white/5 flex justify-between items-center">
                     <div>
-                      <span className="text-[10px] text-slate-400 block">Weighted Recent Avg</span>
-                      <p className="text-xs font-mono font-bold text-white mt-0.5">
+                      <span className="text-[10px] text-yellow-200/70 block">Weighted Recent Avg</span>
+                      <p className="text-xs font-mono font-bold text-yellow-100 mt-0.5">
                         {trendSummary.weightedRecentAverage.toLocaleString()}
                       </p>
                     </div>
@@ -324,12 +324,12 @@ export default function AnalyticsTab() {
                   {/* Simple 5-Year Average */}
                   <div className="bg-black/30 p-2.5 rounded-xl border border-white/5 flex justify-between items-center">
                     <div>
-                      <span className="text-[10px] text-slate-400 block">5-Year Avg Closing</span>
-                      <p className="text-xs font-mono font-bold text-white mt-0.5">
+                      <span className="text-[10px] text-yellow-200/70 block">5-Year Avg Closing</span>
+                      <p className="text-xs font-mono font-bold text-yellow-100 mt-0.5">
                         {trendSummary.averageClosingRank.toLocaleString()}
                       </p>
                     </div>
-                    <span className="text-[9px] text-slate-400 bg-white/5 px-1.5 py-0.5 rounded font-mono">
+                    <span className="text-[9px] text-yellow-200/70 bg-white/5 px-1.5 py-0.5 rounded font-mono">
                       N = {trendSummary.availableYearsCount}
                     </span>
                   </div>
@@ -337,7 +337,7 @@ export default function AnalyticsTab() {
                   {/* Inflation / Deflation Shift */}
                   <div className="bg-black/30 p-3 rounded-xl border border-white/5 space-y-2">
                     <div className="flex justify-between items-center">
-                      <span className="text-[10px] text-slate-400 font-medium">Rank Shift ({trendSummary.availableYears[0]} → 2025)</span>
+                      <span className="text-[10px] text-yellow-200/70 font-medium">Rank Shift ({trendSummary.availableYears[0]} → 2025)</span>
                       <span className={`text-[10px] font-bold ${
                         trendSummary.percentageRankShift > 0 ? 'text-emerald-400' : 'text-pink-400'
                       }`}>
@@ -346,13 +346,13 @@ export default function AnalyticsTab() {
                     </div>
                     <div className="grid grid-cols-2 gap-1.5 pt-0.5">
                       <div className="p-1.5 bg-black/20 rounded border border-white/5">
-                        <span className="text-[9px] text-slate-500 block uppercase font-mono">Change</span>
+                        <span className="text-[9px] text-yellow-200/55 block uppercase font-mono">Change</span>
                         <span className={`font-mono text-xs font-bold leading-none ${trendSummary.absoluteRankShift > 0 ? 'text-emerald-400' : 'text-pink-400'}`}>
                           {trendSummary.absoluteRankShift > 0 ? '+' : ''}{trendSummary.absoluteRankShift.toLocaleString()}
                         </span>
                       </div>
                       <div className="p-1.5 bg-black/20 rounded border border-white/5">
-                        <span className="text-[9px] text-slate-500 block uppercase font-mono">Percent</span>
+                        <span className="text-[9px] text-yellow-200/55 block uppercase font-mono">Percent</span>
                         <span className={`font-mono text-xs font-bold leading-none ${trendSummary.percentageRankShift > 0 ? 'text-emerald-400' : 'text-pink-400'}`}>
                           {trendSummary.percentageRankShift > 0 ? '+' : ''}{trendSummary.percentageRankShift}%
                         </span>
@@ -363,7 +363,7 @@ export default function AnalyticsTab() {
 
                 {/* YoY Highlight if available */}
                 {trendSummary.recentYoYChange && (
-                  <div className="text-[10px] text-slate-400 bg-white/5 p-2 rounded-lg border border-white/5 flex items-center justify-between">
+                  <div className="text-[10px] text-yellow-200/70 bg-white/5 p-2 rounded-lg border border-white/5 flex items-center justify-between">
                     <span>YoY {trendSummary.recentYoYChange.fromYear} ➔ {trendSummary.recentYoYChange.toYear}</span>
                     <span className={`font-mono font-bold ${
                       trendSummary.recentYoYChange.change < 0 ? 'text-pink-400' : 'text-emerald-400'
@@ -384,37 +384,37 @@ export default function AnalyticsTab() {
                 </div>
               </div>
             ) : (
-              <div className="py-8 text-center text-slate-400 space-y-1">
-                <AlertCircle className="w-5 h-5 mx-auto text-slate-500" />
+              <div className="py-8 text-center text-yellow-200/70 space-y-1">
+                <AlertCircle className="w-5 h-5 mx-auto text-yellow-200/55" />
                 <p className="text-xs">No matching historical cutoffs.</p>
-                <p className="text-[10px] text-slate-500 font-mono">Only actual verified historical values are processed.</p>
+                <p className="text-[10px] text-yellow-200/55 font-mono">Only actual verified historical values are processed.</p>
               </div>
             )}
           </div>
 
           {/* Quick Stats Column: Placement details */}
           <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 shadow-xl">
-            <h4 className="text-xs uppercase font-bold text-slate-300 tracking-wider flex items-center gap-1.5">
+            <h4 className="text-xs uppercase font-bold text-yellow-200/85 tracking-wider flex items-center gap-1.5">
               <Landmark className="w-3.5 h-3.5 text-indigo-400" />
               <span>Campus Profile</span>
             </h4>
             
-            <div className="space-y-3 text-xs leading-relaxed text-slate-300">
+            <div className="space-y-3 text-xs leading-relaxed text-yellow-200/85">
               <div className="flex justify-between border-b border-white/5 pb-2">
-                <span className="text-slate-400">Est. Year</span>
-                <span className="font-semibold text-white font-mono">{college.established}</span>
+                <span className="text-yellow-200/70">Est. Year</span>
+                <span className="font-semibold text-yellow-100 font-mono">{college.established}</span>
               </div>
               <div className="flex justify-between border-b border-white/5 pb-2">
-                <span className="text-slate-400">NIRF rank</span>
+                <span className="text-yellow-200/70">NIRF rank</span>
                 <span className="font-semibold text-indigo-400 font-mono"># {college.nirfRank}</span>
               </div>
               <div className="flex justify-between border-b border-white/5 pb-2">
-                <span className="text-slate-400">Average Pack</span>
+                <span className="text-yellow-200/70">Average Pack</span>
                 <span className="font-semibold text-indigo-400 font-mono">{college.placements.average} LPA</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-slate-400">Campus Size</span>
-                <span className="font-semibold text-white">{college.campusArea}</span>
+                <span className="text-yellow-200/70">Campus Size</span>
+                <span className="font-semibold text-yellow-100">{college.campusArea}</span>
               </div>
             </div>
           </div>

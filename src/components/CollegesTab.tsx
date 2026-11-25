@@ -379,7 +379,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
           {/* Back button */}
           <button
             onClick={() => { setSelectedCollegeId(null); setSelectedBranchCode(null); }}
-            className="inline-flex items-center gap-2 text-xs font-bold text-slate-400 hover:text-white hover:border-white/20 transition-all py-1.5 px-3 bg-white/5 border border-white/10 rounded-xl cursor-pointer"
+            className="inline-flex items-center gap-2 text-xs font-bold text-yellow-200/70 hover:text-yellow-100 hover:border-white/20 transition-all py-1.5 px-3 bg-white/5 border border-white/10 rounded-xl cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4 text-indigo-400" />
             <span>Back to College Catalog</span>
@@ -396,23 +396,23 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                 <span className="font-extrabold uppercase tracking-wide bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">
                   {activeCollege.type}
                 </span>
-                <span className="text-slate-500">•</span>
-                <span className="font-semibold text-slate-400 font-mono flex items-center gap-1">
+                <span className="text-yellow-200/55">•</span>
+                <span className="font-semibold text-yellow-200/70 font-mono flex items-center gap-1">
                   <MapPin className="w-3 h-3 text-indigo-400" />
                   {activeCollege.location}
                 </span>
               </div>
 
               <div>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight">
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-yellow-100 tracking-tight leading-tight">
                   {activeCollege.name}
                 </h2>
-                <p className="text-xs font-mono text-slate-400 mt-1 uppercase tracking-widest">
+                <p className="text-xs font-mono text-yellow-200/70 mt-1 uppercase tracking-widest">
                   {activeCollege.shortName} • JoSAA Seating Portal ID: {activeCollege.id}
                 </p>
               </div>
 
-              <p className="text-xs text-slate-300 leading-relaxed max-w-4xl">
+              <p className="text-xs text-yellow-200/85 leading-relaxed max-w-4xl">
                 {activeCollege.description}
               </p>
             </div>
@@ -424,13 +424,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
             <div className="lg:col-span-12 xl:col-span-4 space-y-6">
               {/* Institution Profiles */}
               <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 shadow-xl">
-                <h3 className="text-xs font-bold uppercase text-slate-300 tracking-wider">
+                <h3 className="text-xs font-bold uppercase text-yellow-200/85 tracking-wider">
                   Campus Profile
                 </h3>
 
-                <div className="space-y-3.5 text-xs text-slate-300">
+                <div className="space-y-3.5 text-xs text-yellow-200/85">
                   <div className="flex items-center justify-between border-b border-white/5 pb-2">
-                    <span className="text-slate-400 flex items-center gap-2">
+                    <span className="text-yellow-200/70 flex items-center gap-2">
                       <Trophy className="w-3.5 h-3.5 text-indigo-405" />
                       NIRF India ranking
                     </span>
@@ -438,34 +438,34 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                   </div>
 
                   <div className="flex items-center justify-between border-b border-white/5 pb-2">
-                    <span className="text-slate-400 flex items-center gap-2">
+                    <span className="text-yellow-200/70 flex items-center gap-2">
                       <Calendar className="w-3.5 h-3.5 text-indigo-405" />
                       Established
                     </span>
-                    <span className="font-mono text-white font-semibold">{activeCollege.established}</span>
+                    <span className="font-mono text-yellow-100 font-semibold">{activeCollege.established}</span>
                   </div>
 
                   <div className="flex items-center justify-between border-b border-white/5 pb-2">
-                    <span className="text-slate-400 flex items-center gap-2">
+                    <span className="text-yellow-200/70 flex items-center gap-2">
                       <Scaling className="w-3.5 h-3.5 text-indigo-405" />
                       Campus Area
                     </span>
-                    <span className="font-semibold text-white">{activeCollege.campusArea}</span>
+                    <span className="font-semibold text-yellow-100">{activeCollege.campusArea}</span>
                   </div>
                   
                   <div className="flex items-center justify-between pb-1">
-                    <span className="text-slate-400 flex items-center gap-2">
+                    <span className="text-yellow-200/70 flex items-center gap-2">
                       <GraduationCap className="w-3.5 h-3.5 text-indigo-405" />
                       Entrance Requirement
                     </span>
-                    <span className="font-semibold text-slate-200 uppercase tracking-wider">{activeCollege.admissionType}</span>
+                    <span className="font-semibold text-yellow-200 uppercase tracking-wider">{activeCollege.admissionType}</span>
                   </div>
                 </div>
               </div>
 
               {/* Academic Programs Breakdown Sourced from JoSAA/College Websites */}
               <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 shadow-xl">
-                <h3 className="text-xs font-bold uppercase text-slate-300 tracking-wider flex items-center gap-1.5 border-b border-white/5 pb-2">
+                <h3 className="text-xs font-bold uppercase text-yellow-200/85 tracking-wider flex items-center gap-1.5 border-b border-white/5 pb-2">
                   <BookOpen className="w-4 h-4 text-emerald-450" />
                   <span>JoSAA Academic Intake</span>
                 </h3>
@@ -475,27 +475,27 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                   return (
                     <div className="space-y-2.5 text-xs">
                       <div className="flex items-center justify-between border-b border-white/5 pb-1.5">
-                        <span className="text-slate-400">B.Tech Programs</span>
+                        <span className="text-yellow-200/70">B.Tech Programs</span>
                         <span className="font-bold font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-full border border-emerald-500/20">{breakdown.btech} Offered</span>
                       </div>
                       
                       <div className="flex items-center justify-between border-b border-white/5 pb-1.5">
-                        <span className="text-slate-400">Bachelor of Science (B.S.)</span>
+                        <span className="text-yellow-200/70">Bachelor of Science (B.S.)</span>
                         <span className="font-bold font-mono text-cyan-400 bg-cyan-500/10 px-2 py-0.5 rounded-full border border-cyan-500/20">{breakdown.bs} Offered</span>
                       </div>
 
                       <div className="flex items-center justify-between border-b border-white/5 pb-1.5">
-                        <span className="text-slate-400">Architecture (B.Arch)</span>
+                        <span className="text-yellow-200/70">Architecture (B.Arch)</span>
                         <span className="font-bold font-mono text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded-full border border-amber-500/20">{breakdown.barch} Offered</span>
                       </div>
 
                       <div className="flex items-center justify-between border-b border-white/5 pb-1.5">
-                        <span className="text-slate-400">Dual Degree / Integrated</span>
+                        <span className="text-yellow-200/70">Dual Degree / Integrated</span>
                         <span className="font-bold font-mono text-purple-400 bg-purple-500/10 px-2 py-0.5 rounded-full border border-purple-500/20">{breakdown.dual} Offered</span>
                       </div>
 
-                      <div className="bg-white/5 p-2 rounded-xl text-[10px] text-slate-400 border border-white/5 text-center leading-relaxed font-sans">
-                        Verified across <strong className="text-slate-300">official JoSAA portals</strong> for counseling accuracy.
+                      <div className="bg-white/5 p-2 rounded-xl text-[10px] text-yellow-200/70 border border-white/5 text-center leading-relaxed font-sans">
+                        Verified across <strong className="text-yellow-200/85">official JoSAA portals</strong> for counseling accuracy.
                       </div>
                     </div>
                   );
@@ -505,14 +505,14 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
               {/* Placement packages breakdown */}
               <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 shadow-xl">
                 <div className="flex items-center justify-between border-b border-white/5 pb-3">
-                  <h3 className="text-xs font-bold uppercase text-slate-300 tracking-wider flex items-center gap-1.5">
+                  <h3 className="text-xs font-bold uppercase text-yellow-200/85 tracking-wider flex items-center gap-1.5">
                     <BadgeIndianRupee className="w-4 h-4 text-indigo-450 animate-pulse" />
                     <span>LPA Salary Stats</span>
                   </h3>
                   {selectedBranchCode && (
                     <button
                       onClick={() => setSelectedBranchCode(null)}
-                      className="text-[9px] bg-indigo-500/10 text-indigo-400 hover:text-white hover:bg-indigo-600 px-2 py-0.5 rounded border border-indigo-500/30 transition-all cursor-pointer"
+                      className="text-[9px] bg-indigo-500/10 text-indigo-400 hover:text-on-accent hover:bg-indigo-600 px-2 py-0.5 rounded border border-indigo-500/30 transition-all cursor-pointer"
                     >
                       Reset overall
                     </button>
@@ -521,10 +521,10 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
 
                 {selectedBranchCode ? (
                   <div className="bg-indigo-500/5 border border-indigo-500/20 p-2.5 rounded-xl text-[10px] text-indigo-300">
-                    Inspecting <strong className="text-white">{selectedBranchCode} Specialization</strong>
+                    Inspecting <strong className="text-yellow-100">{selectedBranchCode} Specialization</strong>
                   </div>
                 ) : (
-                  <div className="text-[10px] text-slate-400 bg-black/10 p-2 text-center rounded-xl">
+                  <div className="text-[10px] text-yellow-200/70 bg-black/10 p-2 text-center rounded-xl">
                     Showing overall averages. Click any program branch list card to inspect branch-specific placements.
                   </div>
                 )}
@@ -538,9 +538,9 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     <>
                       <div className="grid grid-cols-3 gap-2 text-center text-xs font-mono">
                         <div className="bg-black/30 p-2.5 rounded-xl border border-white/5">
-                          <span className="text-slate-400 text-[8px] block uppercase">Highest</span>
-                          <span className="font-extrabold text-white text-[14px]">{currentPlacements.highest}</span>
-                          <span className="text-slate-500 block text-[9px] mt-0.5">LPA</span>
+                          <span className="text-yellow-200/70 text-[8px] block uppercase">Highest</span>
+                          <span className="font-extrabold text-yellow-100 text-[14px]">{currentPlacements.highest}</span>
+                          <span className="text-yellow-200/55 block text-[9px] mt-0.5">LPA</span>
                         </div>
                         <div className="bg-indigo-500/10 p-2.5 rounded-xl border border-indigo-500/25">
                           <span className="text-indigo-400 text-[8px] block uppercase font-bold">Average</span>
@@ -548,22 +548,22 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           <span className="text-indigo-400 block text-[9px] mt-0.5">LPA</span>
                         </div>
                         <div className="bg-black/30 p-2.5 rounded-xl border border-white/5">
-                          <span className="text-slate-400 text-[8px] block uppercase">Median</span>
-                          <span className="font-extrabold text-white text-[14px]">{currentPlacements.median}</span>
-                          <span className="text-slate-500 block text-[9px] mt-0.5">LPA</span>
+                          <span className="text-yellow-200/70 text-[8px] block uppercase">Median</span>
+                          <span className="font-extrabold text-yellow-100 text-[14px]">{currentPlacements.median}</span>
+                          <span className="text-yellow-200/55 block text-[9px] mt-0.5">LPA</span>
                         </div>
                       </div>
 
-                      <p className="text-[11px] text-slate-350 leading-relaxed italic bg-black/20 p-3 rounded-xl border border-white/5">
+                      <p className="text-[11px] text-yellow-200/85 leading-relaxed italic bg-black/20 p-3 rounded-xl border border-white/5">
                         {currentPlacements.description}
                       </p>
 
                       {/* Major Recruiters */}
                       <div className="space-y-2 pt-2">
-                        <span className="text-[9px] uppercase font-bold text-slate-400 tracking-wider block">Key Corporate Recruiters</span>
+                        <span className="text-[9px] uppercase font-bold text-yellow-200/70 tracking-wider block">Key Corporate Recruiters</span>
                         <div className="flex flex-wrap gap-1.5">
                           {(currentPlacements.recruiters || activeCollege.placements.recruiters).map(r => (
-                            <span key={r} className="text-[10px] bg-white/5 border border-white/10 text-slate-200 px-2.5 py-0.8 rounded-xl font-medium">
+                            <span key={r} className="text-[10px] bg-white/5 border border-white/10 text-yellow-200 px-2.5 py-0.8 rounded-xl font-medium">
                               {r}
                             </span>
                           ))}
@@ -595,7 +595,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                 return (
                   <>
                     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-3">
-                      <h3 className="font-sans font-bold text-sm text-white flex items-center gap-2">
+                      <h3 className="font-display font-bold text-sm text-yellow-100 flex items-center gap-2">
                         <BookOpen className="w-4 h-4 text-indigo-400" />
                         <span>Offered Engineering programs ({visibleBranches.length} {filterProgramType !== 'All' ? `of ${activeCollege.branches.length}` : ''})</span>
                       </h3>
@@ -614,7 +614,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                             className={`px-3 py-1.5 rounded-xl text-[10px] font-bold tracking-tight transition-all cursor-pointer border ${
                               filterProgramType === pt
                                 ? 'bg-indigo-600/25 border-indigo-500/50 text-indigo-200 shadow-sm'
-                                : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-white'
+                                : 'bg-white/5 border-transparent text-yellow-200/70 hover:bg-white/10 hover:text-yellow-100'
                             }`}
                           >
                             {pt === 'All' ? '🎓 All degree paths' : pt === 'B.Tech' ? '⚙️ B.Tech / B.E.' : pt === 'BS' ? '🔬 B.S. (Science)' : pt === 'Dual' ? '⚡ Dual Degree' : '🏛️ B.Arch'}
@@ -626,7 +626,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     <div className="space-y-3 max-h-[500px] overflow-y-auto pr-2 animate-fade-in">
                       {visibleBranches.length === 0 ? (
                         <div className="p-12 text-center bg-white/5 border border-white/10 rounded-2xl space-y-2">
-                          <p className="text-xs text-slate-400 font-medium">
+                          <p className="text-xs text-yellow-200/70 font-medium">
                             No degrees categorized as <strong className="text-indigo-400">{filterProgramType}</strong> are offered by this institution.
                           </p>
                           <button
@@ -663,7 +663,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                     </span>
                                   )}
                                 </div>
-                                <h4 className="font-sans font-bold text-xs text-white mt-1.5">
+                                <h4 className="font-display font-bold text-xs text-yellow-100 mt-1.5">
                                   {b.name}
                                 </h4>
                                 
@@ -682,20 +682,20 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                 )}
                                 
                                 {/* Placement Statistics right inside the branch card */}
-                                <div className="flex flex-wrap gap-x-3 gap-y-1 mt-2.5 text-[10px] text-slate-400 font-mono">
+                                <div className="flex flex-wrap gap-x-3 gap-y-1 mt-2.5 text-[10px] text-yellow-200/70 font-mono">
                                   <div>Avg: <strong className="text-indigo-300">{bPlacements.average} LPA</strong></div>
                                   <div className="border-r border-white/5 h-2.5 self-center sm:block hidden"></div>
-                                  <div>Highest: <strong className="text-white">{bPlacements.highest} LPA</strong></div>
+                                  <div>Highest: <strong className="text-yellow-100">{bPlacements.highest} LPA</strong></div>
                                   <div className="border-r border-white/5 h-2.5 self-center sm:block hidden"></div>
-                                  <div>Median: <strong className="text-slate-300">{bPlacements.median} LPA</strong></div>
+                                  <div>Median: <strong className="text-yellow-200/85">{bPlacements.median} LPA</strong></div>
                                 </div>
                               </div>
 
                               {/* Quick action triggers */}
                               <div className="flex items-center gap-2 w-full sm:w-auto justify-between sm:justify-end border-t border-white/10 sm:border-0 pt-2.5 sm:pt-0">
                                 <div className="text-left sm:text-right">
-                                  <span className="text-[9px] text-slate-400 block uppercase font-mono">Reference OPEN cutoff</span>
-                                  <span className="font-mono text-xs font-semibold text-slate-200"># {b.baseClosingRankOPEN}</span>
+                                  <span className="text-[9px] text-yellow-200/70 block uppercase font-mono">Reference OPEN cutoff</span>
+                                  <span className="font-mono text-xs font-semibold text-yellow-200"># {b.baseClosingRankOPEN}</span>
                                 </div>
 
                                 <div className="flex gap-2">
@@ -705,7 +705,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                       onTriggerCompare(activeCollege.id, b.code);
                                     }}
                                     title="Add to comparative portal"
-                                    className="p-1 px-2 rounded-xl bg-white/5 border border-white/10 hover:border-white/20 text-slate-400 hover:text-indigo-455 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
+                                    className="p-1 px-2 rounded-xl bg-white/5 border border-white/10 hover:border-white/20 text-yellow-200/70 hover:text-indigo-455 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
                                   >
                                     <Shuffle className="w-3 h-3 text-indigo-400" />
                                     <span>Compare</span>
@@ -719,13 +719,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                     className={`p-1 px-2 rounded-xl border text-[10px] flex items-center gap-1 transition-all cursor-pointer ${
                                       shortlisted
                                         ? 'bg-indigo-500/10 border-indigo-500/30 text-indigo-450 font-bold font-sans'
-                                        : 'bg-white/5 border-white/10 text-slate-400 hover:text-slate-300'
+                                        : 'bg-white/5 border-white/10 text-yellow-200/70 hover:text-yellow-200/85'
                                     }`}
                                   >
                                     {shortlisted ? (
                                       <BookmarkCheck className="w-3 h-3 text-indigo-405" />
                                     ) : (
-                                      <Bookmark className="w-3 h-3 text-slate-405" />
+                                      <Bookmark className="w-3 h-3 text-yellow-200/70" />
                                     )}
                                     <span className="sm:inline hidden">{shortlisted ? 'Shortlisted' : 'Shortlist'}</span>
                                   </button>
@@ -750,13 +750,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
             <div className="flex flex-col lg:flex-row gap-4 items-center justify-between">
               {/* Search Input */}
               <div className="relative w-full lg:w-80">
-                <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+                <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-yellow-200/70" />
                 <input
                   type="text"
                   placeholder="Search campus by name or city..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full bg-white/5 border border-white/10 text-white pl-9 pr-3 py-2.5 rounded-xl text-xs focus:outline-none focus:border-indigo-500 transition-all placeholder:text-slate-500"
+                  className="w-full bg-white/5 border border-white/10 text-yellow-100 pl-9 pr-3 py-2.5 rounded-xl text-xs focus:outline-none focus:border-indigo-500 transition-all placeholder:text-yellow-200/45"
                 />
               </div>
 
@@ -769,8 +769,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                       onClick={() => setFilterType(type as any)}
                       className={`px-3 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition-all cursor-pointer whitespace-nowrap ${
                         filterType === type 
-                          ? 'bg-indigo-600/80 text-white shadow-lg shadow-indigo-600/10 border border-indigo-500/30' 
-                          : 'text-slate-400 hover:text-slate-200 hover:bg-white/5'
+                          ? 'bg-indigo-600/80 text-on-accent shadow-lg shadow-indigo-600/10 border border-indigo-500/30' 
+                          : 'text-yellow-200/70 hover:text-yellow-200 hover:bg-white/5'
                       }`}
                     >
                       {type === 'All' ? 'All' : type === 'Non-JoSAA' ? 'Non-JoSAA' : type === 'JEE-Adv-Other' ? 'JEE-Adv Other' : `${type}s`}
@@ -784,8 +784,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     onClick={() => setViewMode('grid')}
                     className={`flex-1 sm:flex-none px-4 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                       viewMode === 'grid' 
-                        ? 'bg-indigo-600/80 text-white shadow-lg shadow-indigo-600/10' 
-                        : 'text-slate-400 hover:text-slate-200'
+                        ? 'bg-indigo-600/80 text-on-accent shadow-lg shadow-indigo-600/10' 
+                        : 'text-yellow-200/70 hover:text-yellow-200'
                     }`}
                   >
                     <LayoutGrid className="w-3.5 h-3.5" />
@@ -795,8 +795,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     onClick={() => setViewMode('map')}
                     className={`flex-1 sm:flex-none px-4 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                       viewMode === 'map' 
-                        ? 'bg-indigo-600/80 text-white shadow-lg shadow-indigo-600/10' 
-                        : 'text-slate-400 hover:text-slate-200'
+                        ? 'bg-indigo-600/80 text-on-accent shadow-lg shadow-indigo-600/10' 
+                        : 'text-yellow-200/70 hover:text-yellow-200'
                     }`}
                   >
                     <Globe className="w-3.5 h-3.5" />
@@ -806,8 +806,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     onClick={() => setViewMode('hierarchy')}
                     className={`flex-1 sm:flex-none px-4 py-1.5 rounded-lg text-xs font-semibold tracking-wide transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                       viewMode === 'hierarchy' 
-                        ? 'bg-indigo-600/80 text-white shadow-lg shadow-indigo-650/10' 
-                        : 'text-slate-400 hover:text-slate-200'
+                        ? 'bg-indigo-600/80 text-on-accent shadow-lg shadow-indigo-650/10' 
+                        : 'text-yellow-200/70 hover:text-yellow-200'
                     }`}
                   >
                     <Layers className="w-3.5 h-3.5" />
@@ -821,7 +821,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
             <div className="border-t border-white/5 pt-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
               <div className="flex items-center gap-2">
                 <SlidersHorizontal className="w-3.5 h-3.5 text-indigo-400 animate-pulse" />
-                <span className="text-xs text-slate-350 font-bold tracking-tight">Filter by Program Type / Degree Path:</span>
+                <span className="text-xs text-yellow-200/85 font-bold tracking-tight">Filter by Program Type / Degree Path:</span>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {(['All', 'B.Tech', 'BS', 'Dual', 'B.Arch'] as const).map(pt => (
@@ -831,7 +831,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     className={`px-3 py-1.5 rounded-xl text-xs font-extrabold tracking-tight transition-all cursor-pointer border ${
                       filterProgramType === pt
                         ? 'bg-indigo-600/25 border-indigo-500/50 text-indigo-200 shadow-md shadow-indigo-600/5'
-                        : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-white'
+                        : 'bg-white/5 border-transparent text-yellow-200/70 hover:bg-white/10 hover:text-yellow-100'
                     }`}
                   >
                     {pt === 'All' ? '🎓 All Degree Paths' : pt === 'B.Tech' ? '⚙️ B.Tech / B.E.' : pt === 'BS' ? '🔬 B.S. (Science)' : pt === 'Dual' ? '⚡ Dual Degree' : '🏛️ B.Arch (Architecture)'}
@@ -854,7 +854,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     <div>
                       {/* Header line */}
                       <div className="flex items-center justify-between text-[10px] mb-3">
-                        <span className="font-extrabold uppercase tracking-widest bg-black/40 border border-white/5 text-slate-300 px-2 py-0.5 rounded-lg">
+                        <span className="font-extrabold uppercase tracking-widest bg-black/40 border border-white/5 text-yellow-200/85 px-2 py-0.5 rounded-lg">
                           {college.type === 'Non-JoSAA' ? 'Non-JoSAA IIIT' : college.type === 'JEE-Adv-Other' ? 'JEE-Adv (Other)' : college.type}
                         </span>
                         <span className="font-mono text-indigo-400 font-bold flex items-center gap-1">
@@ -862,11 +862,11 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                         </span>
                       </div>
 
-                      <h3 className="font-sans font-bold text-sm text-white group-hover:text-indigo-400 transition-all leading-snug">
+                      <h3 className="font-display font-bold text-sm text-yellow-100 group-hover:text-indigo-400 transition-all leading-snug">
                         {college.name}
                       </h3>
                       
-                      <p className="font-mono text-[10px] text-slate-400 mt-1.5 uppercase tracking-wider flex items-center gap-1">
+                      <p className="font-mono text-[10px] text-yellow-200/70 mt-1.5 uppercase tracking-wider flex items-center gap-1">
                         <MapPin className="w-3 h-3 text-indigo-400" />
                         {college.location}
                       </p>
@@ -889,7 +889,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                         );
                       })()}
 
-                      <p className="text-xs text-slate-400 mt-3 line-clamp-2 leading-relaxed">
+                      <p className="text-xs text-yellow-200/70 mt-3 line-clamp-2 leading-relaxed">
                         {college.description}
                       </p>
                     </div>
@@ -897,13 +897,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     {/* Salary Package strip */}
                     <div className="mt-5 pt-4 border-t border-white/5 flex items-center justify-between">
                       <div>
-                        <span className="text-slate-400 text-[9px] block uppercase font-mono">Average pack</span>
+                        <span className="text-yellow-200/70 text-[9px] block uppercase font-mono">Average pack</span>
                         <span className="font-mono text-xs font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-lg border border-indigo-500/20 inline-block mt-0.5">
                           {college.placements.average} LPA
                         </span>
                       </div>
 
-                      <span className="text-[10px] text-indigo-400 group-hover:text-white font-bold flex items-center gap-0.5 transition-all">
+                      <span className="text-[10px] text-indigo-400 group-hover:text-yellow-100 font-bold flex items-center gap-0.5 transition-all">
                         <span>View Profile</span>
                         <ChevronRight className="w-3.5 h-3.5 mt-0.5" />
                       </span>
@@ -912,7 +912,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                 ))
               ) : (
                 <div className="col-span-full text-center backdrop-blur-md bg-white/5 border border-white/10 p-12 rounded-2xl space-y-3 shadow-xl">
-                  <p className="text-xs text-slate-450">No campuses matched the search query filter.</p>
+                  <p className="text-xs text-yellow-200/70">No campuses matched the search query filter.</p>
                 </div>
               )}
             </div>
@@ -926,11 +926,11 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                 {/* Header indicators */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-white/5 z-10">
                   <div>
-                    <h3 className="text-sm font-extrabold text-white flex items-center gap-2">
+                    <h3 className="text-sm font-extrabold text-yellow-100 flex items-center gap-2">
                       <Compass className="w-4 h-4 text-indigo-400 animate-spin" style={{ animationDuration: '8s' }} />
                       <span>Geoplotting Control Center</span>
                     </h3>
-                    <p className="text-[10px] text-slate-400 mt-0.5">
+                    <p className="text-[10px] text-yellow-200/70 mt-0.5">
                       Hover nodes to inspect or select institutes. Click map controls to change regional focus.
                     </p>
                   </div>
@@ -945,7 +945,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
 
                 {/* Map Control Buttons: Zoom to regions */}
                 <div className="flex flex-wrap gap-1.5 py-4 z-10">
-                  <span className="text-[9px] font-mono uppercase text-slate-400 self-center mr-1">Region Preset:</span>
+                  <span className="text-[9px] font-mono uppercase text-yellow-200/70 self-center mr-1">Region Preset:</span>
                   {(['all', 'north', 'south', 'east', 'west'] as const).map(reg => (
                     <button
                       key={reg}
@@ -953,7 +953,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                       className={`px-2.5 py-1 rounded-lg text-[10px] font-extrabold tracking-tight transition-all cursor-pointer border ${
                         mapRegion === reg
                           ? 'bg-indigo-600/25 border-indigo-500/50 text-indigo-200 shadow-md shadow-indigo-600/5'
-                          : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-white'
+                          : 'bg-white/5 border-transparent text-yellow-200/70 hover:bg-white/10 hover:text-yellow-100'
                       }`}
                     >
                       {reg === 'all' ? '🗺️ All India' : reg === 'north' ? '🏔️ North' : reg === 'south' ? '🌴 South' : reg === 'east' ? '⛩️ East' : '🌅 West'}
@@ -965,7 +965,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                 <div className="relative flex-1 flex items-center justify-center p-3 bg-slate-950/20 rounded-2xl border border-white/5 min-h-[460px] select-none">
                   
                   {/* Fine lat/lon background grid coordinate markers */}
-                  <div className="absolute top-4 left-4 pointer-events-none font-mono text-[8px] text-slate-500 bg-black/20 rounded px-1.5 py-0.5 border border-white/5 flex items-center gap-1.5 z-10">
+                  <div className="absolute top-4 left-4 pointer-events-none font-mono text-[8px] text-yellow-200/55 bg-black/20 rounded px-1.5 py-0.5 border border-white/5 flex items-center gap-1.5 z-10">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                     <span>SYSTEM ONLINE</span>
                   </div>
@@ -1162,7 +1162,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                   <text
                                     x={p.x}
                                     y={p.y - 13}
-                                    fill="#ffffff"
+                                    fill="#fef9c3"
                                     textAnchor="middle"
                                     className="font-sans font-extrabold text-[7.5px]"
                                     stroke="none"
@@ -1197,7 +1197,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     <Building className="w-20 h-20 text-indigo-400 stroke-[1]" />
                   </div>
 
-                  <h3 className="text-xs font-bold uppercase text-slate-400 tracking-wider mb-4 flex items-center gap-2 font-mono">
+                  <h3 className="text-xs font-bold uppercase text-yellow-200/70 tracking-wider mb-4 flex items-center gap-2 font-mono">
                     <Activity className="w-3.5 h-3.5 text-indigo-400" />
                     <span>Institute Inspector</span>
                   </h3>
@@ -1210,9 +1210,9 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                     if (!selectedCollege) {
                       return (
                         <div className="py-12 text-center bg-white/[0.01] border border-white/5 rounded-2xl">
-                          <Compass className="w-8 h-8 text-slate-500 mx-auto opacity-30 stroke-[1.5] mb-2" />
-                          <p className="text-xs text-slate-400 font-semibold">No institutes found matching current filters.</p>
-                          <p className="text-[10px] text-slate-500 mt-1">Try resetting the College type search headers.</p>
+                          <Compass className="w-8 h-8 text-yellow-200/55 mx-auto opacity-30 stroke-[1.5] mb-2" />
+                          <p className="text-xs text-yellow-200/70 font-semibold">No institutes found matching current filters.</p>
+                          <p className="text-[10px] text-yellow-200/55 mt-1">Try resetting the College type search headers.</p>
                         </div>
                       );
                     }
@@ -1224,24 +1224,24 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                             <span className="uppercase bg-indigo-505/10 border border-indigo-500/20 text-indigo-400 px-2 py-0.5 rounded">
                               {selectedCollege.type === 'Non-JoSAA' ? 'Non-JoSAA IIIT' : selectedCollege.type === 'JEE-Adv-Other' ? 'JEE-Adv' : selectedCollege.type}
                             </span>
-                            <span className="text-slate-500">•</span>
+                            <span className="text-yellow-200/55">•</span>
                             <span className="font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-1.5 py-0.5 rounded">
                               NIRF #{selectedCollege.nirfRank}
                             </span>
-                            <span className="text-slate-500">•</span>
-                            <span className="text-slate-400 font-mono">Est. {selectedCollege.established}</span>
+                            <span className="text-yellow-200/55">•</span>
+                            <span className="text-yellow-200/70 font-mono">Est. {selectedCollege.established}</span>
                           </div>
 
-                          <h4 className="text-base font-extrabold text-white mt-2 leading-tight">
+                          <h4 className="text-base font-extrabold text-yellow-100 mt-2 leading-tight">
                             {selectedCollege.name}
                           </h4>
-                          <p className="text-[10px] font-mono text-slate-405 mt-1 flex items-center gap-1">
+                          <p className="text-[10px] font-mono text-yellow-200/70 mt-1 flex items-center gap-1">
                             <MapPin className="w-3 h-3 text-indigo-405" />
                             {selectedCollege.location}
                           </p>
                         </div>
 
-                        <p className="text-xs text-slate-350 leading-relaxed line-clamp-3 bg-black/20 p-3 rounded-xl border border-white/5">
+                        <p className="text-xs text-yellow-200/85 leading-relaxed line-clamp-3 bg-black/20 p-3 rounded-xl border border-white/5">
                           {selectedCollege.description}
                         </p>
 
@@ -1249,12 +1249,12 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                         <div className="grid grid-cols-2 gap-3.5 pt-1">
                           {/* Average placements info */}
                           <div className="bg-white/[0.02] border border-white/5 p-3 rounded-xl">
-                            <span className="text-[8px] font-mono uppercase text-slate-455 block">Average Placement</span>
+                            <span className="text-[8px] font-mono uppercase text-yellow-200/70 block">Average Placement</span>
                             <span className="font-mono text-xs font-extrabold text-indigo-400 mt-0.5 block">{selectedCollege.placements.average} LPA</span>
                           </div>
                           {/* Highest placements info */}
                           <div className="bg-white/[0.02] border border-white/5 p-3 rounded-xl">
-                            <span className="text-[8px] font-mono uppercase text-slate-455 block">Highest Package</span>
+                            <span className="text-[8px] font-mono uppercase text-yellow-200/70 block">Highest Package</span>
                             <span className="font-mono text-xs font-extrabold text-emerald-400 mt-0.5 block">{selectedCollege.placements.highest} LPA</span>
                           </div>
                         </div>
@@ -1262,7 +1262,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                         <div className="flex flex-col sm:flex-row gap-2 pt-2">
                           <button
                             onClick={() => setSelectedCollegeId(selectedCollege.id)}
-                            className="flex-1 inline-flex items-center justify-center gap-1.5 text-xs font-bold text-white bg-indigo-600 hover:bg-indigo-500 transition-all py-2.5 px-3 rounded-xl cursor-pointer"
+                            className="flex-1 inline-flex items-center justify-center gap-1.5 text-xs font-bold text-on-accent bg-indigo-600 hover:bg-indigo-500 transition-all py-2.5 px-3 rounded-xl cursor-pointer"
                           >
                             <GraduationCap className="w-3.5 h-3.5" />
                             <span>Explore Cutoffs & Admission</span>
@@ -1270,7 +1270,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           
                           <button
                             onClick={() => onTriggerCompare(selectedCollege.id, selectedCollege.branches?.[0]?.code || 'CSE')}
-                            className="inline-flex items-center justify-center gap-1 text-xs font-semibold text-slate-350 hover:text-indigo-200 hover:bg-indigo-500/10 bg-white/5 border border-white/10 hover:border-indigo-500/30 px-3.5 py-2.5 rounded-xl transition-all cursor-pointer"
+                            className="inline-flex items-center justify-center gap-1 text-xs font-semibold text-yellow-200/85 hover:text-indigo-200 hover:bg-indigo-500/10 bg-white/5 border border-white/10 hover:border-indigo-500/30 px-3.5 py-2.5 rounded-xl transition-all cursor-pointer"
                           >
                             <Shuffle className="w-3.5 h-3.5" />
                             <span className="sm:inline">Compare</span>
@@ -1283,7 +1283,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
 
                 {/* 2. Interactive quick index of active colleges */}
                 <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-3xl relative shadow-xl flex-1 flex flex-col max-h-[350px]">
-                  <h3 className="text-xs font-bold uppercase text-slate-400 tracking-wider mb-2.5 font-mono">
+                  <h3 className="text-xs font-bold uppercase text-yellow-200/70 tracking-wider mb-2.5 font-mono">
                     <span>Institutes Directory ({filteredColleges.length})</span>
                   </h3>
                   
@@ -1310,29 +1310,29 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                             }}
                             className={`p-3 rounded-2xl border text-left transition-all cursor-pointer flex justify-between items-center ${
                               isSelected
-                                ? 'bg-indigo-650/20 border-indigo-500/45 text-white shadow-md'
-                                : 'bg-white/[0.02] border-white/5 text-slate-350 hover:bg-white/[0.06] hover:border-white/10 hover:text-white'
+                                ? 'bg-indigo-650/20 border-indigo-500/45 text-yellow-100 shadow-md'
+                                : 'bg-white/[0.02] border-white/5 text-yellow-200/85 hover:bg-white/[0.06] hover:border-white/10 hover:text-yellow-100'
                             }`}
                           >
                             <div className="space-y-1">
                               <div className="flex items-center gap-1.5">
-                                <span className="text-[8px] font-extrabold uppercase font-mono px-1.5 py-0.5 rounded bg-black/40 border border-white/5 text-slate-400">
+                                <span className="text-[8px] font-extrabold uppercase font-mono px-1.5 py-0.5 rounded bg-black/40 border border-white/5 text-yellow-200/70">
                                   {college.shortName}
                                 </span>
-                                <span className="text-[8px] font-mono text-slate-500">NIRF rank: #{college.nirfRank}</span>
+                                <span className="text-[8px] font-mono text-yellow-200/55">NIRF rank: #{college.nirfRank}</span>
                               </div>
                               <h5 className="font-sans font-bold text-xs truncate max-w-[210px] sm:max-w-xs">{college.name}</h5>
                             </div>
                             
                             <div className="text-right">
-                              <span className="text-[8px] font-mono uppercase text-slate-400 block leading-none">Placement Avg</span>
+                              <span className="text-[8px] font-mono uppercase text-yellow-200/70 block leading-none">Placement Avg</span>
                               <span className="font-mono text-xs font-extrabold text-indigo-400 mt-1 block leading-none">{college.placements.average} LPA</span>
                             </div>
                           </div>
                         );
                       })
                     ) : (
-                      <div className="py-6 text-center text-xs text-slate-450">No campuses matched the search parameters.</div>
+                      <div className="py-6 text-center text-xs text-yellow-200/70">No campuses matched the search parameters.</div>
                     )}
                   </div>
                 </div>
@@ -1345,11 +1345,11 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
               <div className="backdrop-blur-md bg-white/5 border border-white/10 p-5 rounded-2xl space-y-4 shadow-xl">
                 <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 border-b border-white/5 pb-3">
                   <div>
-                    <h3 className="text-sm font-bold text-white flex items-center gap-1.5">
+                    <h3 className="text-sm font-bold text-yellow-100 flex items-center gap-1.5">
                       <SlidersHorizontal className="w-4 h-4 text-indigo-400" />
                       <span>Cutoff Exploration Settings</span>
                     </h3>
-                    <p className="text-[10px] text-slate-400 mt-1">
+                    <p className="text-[10px] text-yellow-200/70 mt-1">
                       Configure Category, Quotas, and Gender parameters to inspect specific historical opening and closing cutoff brackets below.
                     </p>
                   </div>
@@ -1358,13 +1358,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                   <div className="flex gap-2 w-full sm:w-auto">
                     <button
                       onClick={expandAllColleges}
-                      className="flex-1 sm:flex-none text-[10px] bg-indigo-500/10 hover:bg-indigo-600 hover:text-white hover:border-indigo-650 text-indigo-300 px-3 py-1.5 rounded-xl border border-indigo-500/30 transition-all cursor-pointer font-semibold"
+                      className="flex-1 sm:flex-none text-[10px] bg-indigo-500/10 hover:bg-indigo-600 hover:text-on-accent hover:border-indigo-650 text-indigo-300 px-3 py-1.5 rounded-xl border border-indigo-500/30 transition-all cursor-pointer font-semibold"
                     >
                       Expand All ({filteredColleges.length})
                     </button>
                     <button
                       onClick={collapseAllColleges}
-                      className="flex-1 sm:flex-none text-[10px] bg-white/5 hover:bg-white/10 text-slate-350 hover:text-white px-3 py-1.5 rounded-xl border border-white/10 transition-all cursor-pointer font-semibold"
+                      className="flex-1 sm:flex-none text-[10px] bg-white/5 hover:bg-white/10 text-yellow-200/85 hover:text-yellow-100 px-3 py-1.5 rounded-xl border border-white/10 transition-all cursor-pointer font-semibold"
                     >
                       Collapse All
                     </button>
@@ -1385,7 +1385,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           className={`px-2.5 py-1.5 rounded-lg text-[10px] font-extrabold tracking-tight transition-all cursor-pointer ${
                             hierarchyCategory === cat
                               ? 'bg-indigo-650/45 border border-indigo-500/50 text-indigo-200'
-                              : 'bg-white/5 border border-white/5 text-slate-400 hover:bg-white/10 hover:text-white'
+                              : 'bg-white/5 border border-white/5 text-yellow-200/70 hover:bg-white/10 hover:text-yellow-100'
                           }`}
                         >
                           {cat}
@@ -1407,14 +1407,14 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           className={`flex-1 px-3 py-1.5 rounded-lg text-[10px] font-extrabold tracking-tight transition-all cursor-pointer ${
                             hierarchyQuota === qt
                               ? 'bg-indigo-650/45 border border-indigo-500/50 text-indigo-200'
-                              : 'bg-white/5 border border-white/5 text-slate-400 hover:bg-white/10 hover:text-white'
+                              : 'bg-white/5 border border-white/5 text-yellow-200/70 hover:bg-white/10 hover:text-yellow-100'
                           }`}
                         >
                           {qt === 'OS' ? 'OS (Other State)' : 'HS (Home State)'}
                         </button>
                       ))}
                     </div>
-                    <p className="text-[8px] text-slate-500 mt-1.5 font-mono">
+                    <p className="text-[8px] text-yellow-200/55 mt-1.5 font-mono">
                       * IIT category matches dynamically default to AI (All India) quota rules.
                     </p>
                   </div>
@@ -1432,7 +1432,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           className={`flex-1 px-3 py-1.5 rounded-lg text-[10px] font-extrabold tracking-tight transition-all cursor-pointer ${
                             hierarchyGender === gd
                               ? 'bg-indigo-650/45 border border-indigo-500/50 text-indigo-200'
-                              : 'bg-white/5 border border-white/5 text-slate-400 hover:bg-white/10 hover:text-white'
+                              : 'bg-white/5 border border-white/5 text-yellow-200/70 hover:bg-white/10 hover:text-yellow-100'
                           }`}
                         >
                           {gd}
@@ -1453,7 +1453,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                         key={college.id}
                         className={`backdrop-blur-md rounded-2xl border overflow-hidden transition-all duration-300 ${
                           isExpanded 
-                            ? 'bg-[#0f172a]/60 border-indigo-500/30' 
+                            ? 'bg-[var(--surface-card)] border-indigo-500/30' 
                             : 'bg-white/5 border-white/10 hover:border-white/20'
                         }`}
                       >
@@ -1463,11 +1463,11 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           className="p-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 cursor-pointer select-none border-b border-transparent"
                         >
                           <div className="flex items-center gap-3.5">
-                            <div className="p-2 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-350 shrink-0">
+                            <div className="p-2 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-yellow-200/85 shrink-0">
                               {isExpanded ? (
                                 <ChevronUp className="w-4 h-4 text-indigo-400" />
                               ) : (
-                                <ChevronDown className="w-4 h-4 text-slate-400" />
+                                <ChevronDown className="w-4 h-4 text-yellow-200/70" />
                               )}
                             </div>
 
@@ -1479,14 +1479,14 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                 <span className="font-mono text-[9px] text-emerald-400 font-bold bg-emerald-500/10 border border-emerald-500/20 px-1.5 py-0.5 rounded">
                                   NIRF #{college.nirfRank}
                                 </span>
-                                <span className="text-[10px] text-slate-400 font-mono">Estd {college.established}</span>
+                                <span className="text-[10px] text-yellow-200/70 font-mono">Estd {college.established}</span>
                               </div>
 
-                              <h4 className="font-sans font-bold text-sm text-white mt-1.5">
+                              <h4 className="font-display font-bold text-sm text-yellow-100 mt-1.5">
                                 {college.name} <span className="text-xs text-indigo-450 font-mono font-bold">({college.shortName})</span>
                               </h4>
 
-                              <p className="font-mono text-[9px] text-slate-400 mt-1 flex items-center gap-1 uppercase tracking-wide">
+                              <p className="font-mono text-[9px] text-yellow-200/70 mt-1 flex items-center gap-1 uppercase tracking-wide">
                                 <MapPin className="w-3 h-3 text-indigo-400" />
                                 {college.location}
                               </p>
@@ -1496,15 +1496,15 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                           {/* Quick Stats Block for Right header area */}
                           <div className="flex flex-wrap items-center gap-3 self-stretch md:self-auto border-t border-white/5 md:border-t-0 pt-3 md:pt-0 justify-between md:justify-end">
                             <div className="text-left md:text-right">
-                              <span className="text-slate-400 text-[8px] block uppercase font-mono">Placements average</span>
+                              <span className="text-yellow-200/70 text-[8px] block uppercase font-mono">Placements average</span>
                               <span className="font-mono text-xs font-bold text-indigo-400 bg-indigo-500/10 px-2.5 py-0.5 rounded-lg border border-indigo-500/20 inline-block mt-0.5">
                                 {college.placements.average} LPA
                               </span>
                             </div>
 
                             <div className="text-left md:text-right">
-                              <span className="text-slate-400 text-[8px] block uppercase font-mono">Academic Branches</span>
-                              <span className="font-mono text-xs font-bold text-slate-305 bg-black/30 px-2.5 py-0.5 rounded-lg border border-white/5 inline-block mt-0.5">
+                              <span className="text-yellow-200/70 text-[8px] block uppercase font-mono">Academic Branches</span>
+                              <span className="font-mono text-xs font-bold text-yellow-200/85 bg-black/30 px-2.5 py-0.5 rounded-lg border border-white/5 inline-block mt-0.5">
                                 {(() => {
                                   const matchingCount = college.branches.filter(b => 
                                     matchesProgramType(b.degrees, b.name, b.code, filterProgramType)
@@ -1521,7 +1521,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                 e.stopPropagation();
                                 setSelectedCollegeId(college.id);
                               }}
-                              className="px-3 py-2 rounded-xl bg-indigo-600/80 hover:bg-indigo-600 hover:text-white text-white font-bold text-[10px] flex items-center gap-1 transition-all shadow-md cursor-pointer"
+                              className="px-3 py-2 rounded-xl bg-indigo-600/80 hover:bg-indigo-600 hover:text-on-accent text-yellow-100 font-bold text-[10px] flex items-center gap-1 transition-all shadow-md cursor-pointer"
                             >
                               <span>Inspect Campus</span>
                               <ChevronRight className="w-3.5 h-3.5" />
@@ -1531,9 +1531,9 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
 
                         {/* Collapsible programs (branches) listing inside college block */}
                         {isExpanded && (
-                          <div className="bg-[#0b101d]/60 border-t border-white/10 p-5 space-y-4">
-                            <div className="flex items-center justify-between text-[11px] text-slate-450 border-b border-white/5 pb-2">
-                              <span className="font-bold uppercase tracking-wider flex items-center gap-1.5 text-slate-300">
+                          <div className="bg-[var(--surface-card)] border-t border-white/10 p-5 space-y-4">
+                            <div className="flex items-center justify-between text-[11px] text-yellow-200/70 border-b border-white/5 pb-2">
+                              <span className="font-bold uppercase tracking-wider flex items-center gap-1.5 text-yellow-200/85">
                                 <BookOpen className="w-3.5 h-3.5 text-indigo-400" />
                                 <span>Academic disciplines hierarchy</span>
                               </span>
@@ -1551,7 +1551,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                 if (visibleBranches.length === 0) {
                                   return (
                                     <div className="p-8 text-center bg-white/[0.01] border border-white/5 rounded-xl space-y-1.5">
-                                      <p className="text-[10px] text-slate-400 font-semibold">
+                                      <p className="text-[10px] text-yellow-200/70 font-semibold">
                                         No departments matching the selected degree path of <strong className="text-indigo-400">{filterProgramType}</strong> are offered in this branch directory.
                                       </p>
                                     </div>
@@ -1580,7 +1580,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                     key={b.code}
                                     className={`rounded-xl border transition-all duration-200 overflow-hidden ${
                                       isBranchExpanded 
-                                        ? 'bg-[#1e293b]/50 border-indigo-500/40' 
+                                        ? 'bg-[var(--surface-card)] border-indigo-500/40' 
                                         : 'bg-white/[0.02] border-white/5 hover:border-white/10 hover:bg-white/[0.04]'
                                     }`}
                                   >
@@ -1594,7 +1594,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                           <span className="font-mono text-[9px] font-extrabold uppercase tracking-widest bg-indigo-500/10 text-indigo-305 px-1.5 py-0.5 rounded border border-indigo-500/20">
                                             {b.code}
                                           </span>
-                                          <span className="font-bold text-xs text-white">
+                                          <span className="font-bold text-xs text-yellow-100">
                                             {b.name}
                                           </span>
                                           {b.degrees && b.degrees.map((deg, ix) => (
@@ -1610,13 +1610,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                           </span>
                                         </div>
 
-                                        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-2 text-[9px] text-slate-400 font-mono">
+                                        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-2 text-[9px] text-yellow-200/70 font-mono">
                                           <div>Avg placement: <strong className="text-emerald-400">{bPlacements.average} LPA</strong></div>
-                                          <div className="text-slate-750">•</div>
-                                          <div>Highest offer: <strong className="text-slate-205">{bPlacements.highest} LPA</strong></div>
-                                          <div className="text-slate-750">•</div>
+                                          <div className="text-yellow-200/55">•</div>
+                                          <div>Highest offer: <strong className="text-yellow-200">{bPlacements.highest} LPA</strong></div>
+                                          <div className="text-yellow-200/55">•</div>
                                           <div>Seat Intake: <strong className="text-amber-305">{getBranchSeats(college, b.code)} seats</strong></div>
-                                          <div className="text-slate-750">•</div>
+                                          <div className="text-yellow-200/55">•</div>
                                           <div>Baseline CRL Closing code: <strong className="text-indigo-400"># {b.baseClosingRankOPEN}</strong></div>
                                         </div>
                                       </div>
@@ -1629,7 +1629,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                               onTriggerCompare(college.id, b.code);
                                             }}
                                             title="Add to comparator portal"
-                                            className="p-1 px-2 rounded-lg bg-white/5 border border-white/10 hover:border-white/20 hover:text-white text-slate-350 text-[9px] flex items-center gap-1 transition-colors cursor-pointer"
+                                            className="p-1 px-2 rounded-lg bg-white/5 border border-white/10 hover:border-white/20 hover:text-yellow-100 text-yellow-200/85 text-[9px] flex items-center gap-1 transition-colors cursor-pointer"
                                           >
                                             <Shuffle className="w-2.5 h-2.5 text-indigo-400" />
                                             <span>Compare</span>
@@ -1643,19 +1643,19 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                             className={`p-1 px-2 rounded-lg border text-[9px] flex items-center gap-1 transition-all cursor-pointer ${
                                               shortlisted
                                                 ? 'bg-indigo-500/10 border-indigo-500/30 text-indigo-400 font-bold'
-                                                : 'bg-white/5 border-white/10 text-slate-400 hover:text-slate-205'
+                                                : 'bg-white/5 border-white/10 text-yellow-200/70 hover:text-yellow-200'
                                             }`}
                                           >
                                             {shortlisted ? (
                                               <BookmarkCheck className="w-2.5 h-2.5 text-indigo-405" />
                                             ) : (
-                                              <Bookmark className="w-2.5 h-2.5 text-slate-405" />
+                                              <Bookmark className="w-2.5 h-2.5 text-yellow-200/70" />
                                             )}
                                             <span>{shortlisted ? 'Shortlisted' : 'Shortlist'}</span>
                                           </button>
                                         </div>
 
-                                        <div className={`p-1.5 rounded-lg bg-white/5 border border-white/5 text-slate-400 transition-colors ${
+                                        <div className={`p-1.5 rounded-lg bg-white/5 border border-white/5 text-yellow-200/70 transition-colors ${
                                           isBranchExpanded ? 'rotate-180 bg-indigo-500/10 text-indigo-405 border-indigo-500/20' : ''
                                         }`}>
                                           <ChevronDown className="w-3.5 h-3.5" />
@@ -1665,13 +1665,13 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
 
                                     {/* Embedded 5-Year Cutoff Ranges Drill Down Display */}
                                     {isBranchExpanded && (
-                                      <div className="bg-[#030712]/75 border-t border-white/5 p-4 space-y-4 font-sans text-slate-300">
+                                      <div className="bg-[var(--surface-input)] border-t border-white/5 p-4 space-y-4 font-sans text-yellow-200/85">
                                         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
                                           <div>
                                             <span className="text-[9px] font-bold text-indigo-305 uppercase tracking-widest font-mono">
                                               Historical Admissions Drift (2021 - 2025)
                                             </span>
-                                            <p className="text-[10px] text-slate-450 mt-0.5">
+                                            <p className="text-[10px] text-yellow-200/70 mt-0.5">
                                               Showing cutoff boundaries of the final allotment rounds for category <strong className="text-indigo-400">{hierarchyCategory}</strong>, quota <strong className="text-indigo-400">{matchedQuota}</strong>, gender <strong className="text-indigo-400">{hierarchyGender}</strong>.
                                             </p>
                                           </div>
@@ -1681,14 +1681,14 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                         </div>
 
                                         {/* Dynamic Seat Intake Capacity & Context alert */}
-                                        <div className="flex flex-col md:flex-row gap-3 items-stretch bg-indigo-950/20 border border-indigo-500/15 p-3.5 rounded-xl shadow-inner text-slate-300">
+                                        <div className="flex flex-col md:flex-row gap-3 items-stretch bg-indigo-950/20 border border-indigo-500/15 p-3.5 rounded-xl shadow-inner text-yellow-200/85">
                                           <div className="flex items-center gap-2.5 shrink-0">
                                             <div className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-sm">
                                               🎟️
                                             </div>
                                             <div>
-                                              <span className="text-[8.5px] text-slate-450 block font-mono uppercase tracking-wide leading-none">Total Seat Capacity</span>
-                                              <span className="text-xs font-bold text-white font-mono flex items-center gap-1 mt-0.5 whitespace-nowrap">
+                                              <span className="text-[8.5px] text-yellow-200/70 block font-mono uppercase tracking-wide leading-none">Total Seat Capacity</span>
+                                              <span className="text-xs font-bold text-yellow-100 font-mono flex items-center gap-1 mt-0.5 whitespace-nowrap">
                                                 <span className="text-amber-300 text-sm font-black">{getBranchSeats(college, b.code)}</span> 
                                                 <span>Annual Open Intake</span>
                                               </span>
@@ -1696,7 +1696,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                           </div>
                                           <div className="hidden md:block w-px bg-white/5 self-stretch"></div>
                                           <div className="flex-1 flex items-center">
-                                            <p className="text-[10px] text-slate-400 leading-normal">
+                                            <p className="text-[10px] text-yellow-200/70 leading-normal">
                                               <strong className="text-indigo-305 font-semibold">Probability Cushion:</strong> A larger seat buffer of <strong className="text-amber-300 font-mono font-bold">{getBranchSeats(college, b.code)} seats</strong> increases ranks tolerance bandwidth. This widens the absolute entry-to-cutoff margin, keeping predicted cutoff predictability stable over JoSAA counselling allocation rounds.
                                             </p>
                                           </div>
@@ -1720,7 +1720,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                                   {/* Year Flag */}
                                                   <div className="flex items-center gap-3 shrink-0">
                                                     <div className="text-center w-12 border-r border-white/5 pr-2">
-                                                      <span className="text-xs font-black text-white block font-mono">
+                                                      <span className="text-xs font-black text-yellow-100 block font-mono">
                                                         {cutoff.year}
                                                       </span>
                                                       {isLatest && (
@@ -1730,8 +1730,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                                       )}
                                                     </div>
                                                     <div>
-                                                      <span className="text-[8px] text-slate-455 block uppercase font-mono">Counseling Channel</span>
-                                                      <span className="text-[10px] font-semibold text-slate-300 font-mono block">
+                                                      <span className="text-[8px] text-yellow-200/70 block uppercase font-mono">Counseling Channel</span>
+                                                      <span className="text-[10px] font-semibold text-yellow-200/85 font-mono block">
                                                         {cutoff.counselingRound || (college.type === 'IIT' ? 'JoSAA Round 6' : 'CSAB Special Round 3')}
                                                       </span>
                                                     </div>
@@ -1739,8 +1739,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
 
                                                   {/* Visual Slider/Meter representation */}
                                                   <div className="flex-1 md:px-4 flex flex-col justify-center">
-                                                    <div className="flex justify-between text-[9px] text-slate-400 font-mono mb-1">
-                                                      <span>Opening Allocation: <strong className="text-slate-300"># {cutoff.openingRank.toLocaleString()}</strong></span>
+                                                    <div className="flex justify-between text-[9px] text-yellow-200/70 font-mono mb-1">
+                                                      <span>Opening Allocation: <strong className="text-yellow-200/85"># {cutoff.openingRank.toLocaleString()}</strong></span>
                                                       <span>Closing Cutoff: <strong className="text-indigo-400"># {cutoff.closingRank.toLocaleString()}</strong></span>
                                                     </div>
 
@@ -1755,20 +1755,20 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                                       ></div>
                                                     </div>
 
-                                                    <div className="flex justify-between text-[8px] text-slate-500 font-mono mt-1 flex-wrap gap-1">
+                                                    <div className="flex justify-between text-[8px] text-yellow-200/55 font-mono mt-1 flex-wrap gap-1">
                                                       <div className="flex items-center gap-1.5 flex-wrap">
                                                         <span>Seat opening-to-closing size:</span>
                                                         <span className="text-[7.5px] bg-indigo-500/10 text-amber-300 border border-indigo-500/20 px-1.5 py-0.5 rounded font-mono">
                                                           {Math.round(selectiveBracketRange / getBranchSeats(college, b.code)).toLocaleString()} ranks/seat density
                                                         </span>
                                                       </div>
-                                                      <span className="font-bold text-slate-450">{selectiveBracketRange.toLocaleString()} ranks wide</span>
+                                                      <span className="font-bold text-yellow-200/70">{selectiveBracketRange.toLocaleString()} ranks wide</span>
                                                     </div>
                                                   </div>
 
                                                   {/* Final Closing Cutoff value block */}
                                                   <div className="flex md:flex-col justify-between md:justify-center items-center md:items-end border-t border-white/5 md:border-0 pt-2.5 md:pt-0 shrink-0">
-                                                    <span className="text-[8px] text-slate-455 uppercase tracking-tight font-mono">Closing seat value</span>
+                                                    <span className="text-[8px] text-yellow-200/70 uppercase tracking-tight font-mono">Closing seat value</span>
                                                     <span className="font-mono text-xs font-black text-indigo-300 block mt-0.5">
                                                       # {cutoff.closingRank.toLocaleString()}
                                                     </span>
@@ -1779,8 +1779,8 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                                           </div>
                                         ) : (
                                           <div className="text-center p-6 bg-black/30 border border-white/5 rounded-xl space-y-1">
-                                            <p className="text-xs text-slate-300 font-bold">No historical allocation data for this pool combo.</p>
-                                            <p className="text-[10px] text-slate-450 leading-relaxed max-w-lg mx-auto">
+                                            <p className="text-xs text-yellow-200/85 font-bold">No historical allocation data for this pool combo.</p>
+                                            <p className="text-[10px] text-yellow-200/70 leading-relaxed max-w-lg mx-auto">
                                               This academic category has no allocated seat records at this department. This usually happens under rare/restricted sub-quotas (e.g., ST + Female-Only seats inside specialized branch programs). Try altering Category/Gender filters at the top control bar.
                                             </p>
                                           </div>
@@ -1799,7 +1799,7 @@ export default function CollegesTab({ user, onUpdateUser, onTriggerCompare }: Co
                   })
                 ) : (
                   <div className="text-center backdrop-blur-md bg-white/5 border border-white/10 p-12 rounded-2xl space-y-3 shadow-xl">
-                    <p className="text-xs text-slate-400 font-semibold">No campuses matched the filtered query tree.</p>
+                    <p className="text-xs text-yellow-200/70 font-semibold">No campuses matched the filtered query tree.</p>
                   </div>
                 )}
               </div>

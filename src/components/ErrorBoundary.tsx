@@ -39,17 +39,17 @@ export default class ErrorBoundary extends Component<Props, State> {
           </div>
           
           <div className="space-y-2">
-            <h2 className="text-xl font-extrabold text-white font-sans uppercase tracking-tight">
+            <h2 className="text-xl font-extrabold text-yellow-100 font-display uppercase tracking-tight">
               Admissions Engine Interrupt
             </h2>
-            <p className="text-xs text-slate-400 font-sans max-w-md mx-auto">
+            <p className="text-xs text-yellow-200/70 font-sans max-w-md mx-auto">
               A temporary runtime rendering exception was encountered. This can occasionally occur during offline state synchronization or chart layout recalibrations.
             </p>
           </div>
 
           {this.state.error && (
-            <div className="bg-[#080d1a] border border-white/5 rounded-xl p-4 text-left">
-              <span className="text-[9px] uppercase tracking-wider font-mono font-bold text-slate-500 block mb-1">
+            <div className="bg-[var(--surface-input)] border border-white/5 rounded-xl p-4 text-left">
+              <span className="text-[9px] uppercase tracking-wider font-mono font-bold text-yellow-200/55 block mb-1">
                 Diagnostic Trace
               </span>
               <p className="font-mono text-[11px] text-rose-300 break-all select-all leading-normal">
@@ -61,7 +61,7 @@ export default class ErrorBoundary extends Component<Props, State> {
           <div className="pt-2">
             <button
               onClick={this.handleReset}
-              className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl text-xs font-bold transition-all shadow-lg shadow-indigo-600/15 flex items-center gap-2 mx-auto cursor-pointer"
+              className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-on-accent rounded-xl text-xs font-bold transition-all shadow-lg shadow-indigo-600/15 flex items-center gap-2 mx-auto cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Restore Workspace Terminal</span>

@@ -229,8 +229,8 @@ export async function POST(req: NextRequest) {
         </div>
         <div className="relative z-10 max-w-4xl space-y-2">
           <span className="text-[10px] uppercase font-bold tracking-widest text-indigo-400 font-mono">Whitepaper Document</span>
-          <h2 className="text-2xl font-extrabold text-white tracking-tight leading-none font-sans">RankWise Production Architecture</h2>
-          <p className="text-xs text-slate-300 leading-relaxed pt-1">
+          <h2 className="text-2xl font-extrabold text-yellow-100 tracking-tight leading-none font-display">RankWise Production Architecture</h2>
+          <p className="text-xs text-yellow-200/85 leading-relaxed pt-1">
             This dashboard lays out our proposed production-grade Blueprint utilizing a Next.js 15 App Router architecture, a robust PostgreSQL schema mapped with Prisma ORM, and high-performance serverless endpoints and deployments.
           </p>
         </div>
@@ -241,7 +241,7 @@ export async function POST(req: NextRequest) {
         <button
           onClick={() => setActiveSub('folder')}
           className={`px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 shrink-0 transition-all cursor-pointer ${
-            activeSub === 'folder' ? 'bg-white/10 text-white border border-white/10 shadow-lg font-bold' : 'text-slate-400 hover:text-white'
+            activeSub === 'folder' ? 'bg-white/10 text-yellow-100 border border-white/10 shadow-lg font-bold' : 'text-yellow-200/70 hover:text-yellow-100'
           }`}
         >
           <FolderGit2 className="w-3.5 h-3.5 text-indigo-400" />
@@ -251,7 +251,7 @@ export async function POST(req: NextRequest) {
         <button
           onClick={() => setActiveSub('schema')}
           className={`px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 shrink-0 transition-all cursor-pointer ${
-            activeSub === 'schema' ? 'bg-white/10 text-white border border-white/10 shadow-lg font-bold' : 'text-slate-400 hover:text-white'
+            activeSub === 'schema' ? 'bg-white/10 text-yellow-100 border border-white/10 shadow-lg font-bold' : 'text-yellow-200/70 hover:text-yellow-100'
           }`}
         >
           <Database className="w-3.5 h-3.5 text-indigo-400" />
@@ -261,7 +261,7 @@ export async function POST(req: NextRequest) {
         <button
           onClick={() => setActiveSub('api')}
           className={`px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 shrink-0 transition-all cursor-pointer ${
-            activeSub === 'api' ? 'bg-white/10 text-white border border-white/10 shadow-lg font-bold' : 'text-slate-400 hover:text-white'
+            activeSub === 'api' ? 'bg-white/10 text-yellow-100 border border-white/10 shadow-lg font-bold' : 'text-yellow-200/70 hover:text-yellow-100'
           }`}
         >
           <Terminal className="w-3.5 h-3.5 text-indigo-400" />
@@ -271,7 +271,7 @@ export async function POST(req: NextRequest) {
         <button
           onClick={() => setActiveSub('stack')}
           className={`px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 shrink-0 transition-all cursor-pointer ${
-            activeSub === 'stack' ? 'bg-white/10 text-white border border-white/10 shadow-lg font-bold' : 'text-slate-400 hover:text-white'
+            activeSub === 'stack' ? 'bg-white/10 text-yellow-100 border border-white/10 shadow-lg font-bold' : 'text-yellow-200/70 hover:text-yellow-100'
           }`}
         >
           <Cpu className="w-3.5 h-3.5 text-indigo-400" />
@@ -281,7 +281,7 @@ export async function POST(req: NextRequest) {
         <button
           onClick={() => setActiveSub('deployment')}
           className={`px-4 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 shrink-0 transition-all cursor-pointer ${
-            activeSub === 'deployment' ? 'bg-white/10 text-white border border-white/10 shadow-lg font-bold' : 'text-slate-400 hover:text-white'
+            activeSub === 'deployment' ? 'bg-white/10 text-yellow-100 border border-white/10 shadow-lg font-bold' : 'text-yellow-200/70 hover:text-yellow-100'
           }`}
         >
           <Globe className="w-3.5 h-3.5 text-indigo-400" />
@@ -295,12 +295,12 @@ export async function POST(req: NextRequest) {
           <div className="space-y-4">
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <div>
-                <h3 className="text-sm font-bold text-white font-sans">Next.js 15 App Router File Layout</h3>
-                <p className="text-[11px] text-slate-400 mt-0.5">Perfect separation of SSR page structures, server proxy routes, and static schemas.</p>
+                <h3 className="text-sm font-bold text-yellow-100 font-display">Next.js 15 App Router File Layout</h3>
+                <p className="text-[11px] text-yellow-200/70 mt-0.5">Perfect separation of SSR page structures, server proxy routes, and static schemas.</p>
               </div>
               <button 
                 onClick={() => copyToClipboard(foldersStructureTree)}
-                className="p-1.5 px-3 bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white rounded-lg border border-white/10 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
+                className="p-1.5 px-3 bg-white/5 hover:bg-white/10 text-yellow-200/85 hover:text-yellow-100 rounded-lg border border-white/10 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
               >
                 <Copy className="w-3 h-3 text-indigo-400" />
                 <span>{copied ? 'Copied' : 'Copy'}</span>
@@ -308,7 +308,7 @@ export async function POST(req: NextRequest) {
             </div>
             
             {/* Visual Folder code block */}
-            <pre className="p-4 bg-black/40 rounded-xl border border-white/5 font-mono text-xs text-slate-300 overflow-x-auto leading-relaxed shadow-inner">
+            <pre className="p-4 bg-black/40 rounded-xl border border-white/5 font-mono text-xs text-yellow-200/85 overflow-x-auto leading-relaxed shadow-inner">
               {foldersStructureTree}
             </pre>
           </div>
@@ -318,12 +318,12 @@ export async function POST(req: NextRequest) {
           <div className="space-y-4">
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <div>
-                <h3 className="text-sm font-bold text-white font-sans">Relational PostgreSQL prisma.schema declarations</h3>
-                <p className="text-[11px] text-slate-400 mt-0.5">Strict database models mapping user credentials, placements packages, colleges, and catalog volatility.</p>
+                <h3 className="text-sm font-bold text-yellow-100 font-display">Relational PostgreSQL prisma.schema declarations</h3>
+                <p className="text-[11px] text-yellow-200/70 mt-0.5">Strict database models mapping user credentials, placements packages, colleges, and catalog volatility.</p>
               </div>
               <button 
                 onClick={() => copyToClipboard(prismaSchemaCode)}
-                className="p-1.5 px-3 bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white rounded-lg border border-white/10 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
+                className="p-1.5 px-3 bg-white/5 hover:bg-white/10 text-yellow-200/85 hover:text-yellow-100 rounded-lg border border-white/10 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
               >
                 <Copy className="w-3 h-3 text-indigo-400" />
                 <span>{copied ? 'Copied' : 'Copy'}</span>
@@ -341,12 +341,12 @@ export async function POST(req: NextRequest) {
           <div className="space-y-4">
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <div>
-                <h3 className="text-sm font-bold text-white font-sans">RESTful API Architecture Route Example</h3>
-                <p className="text-[11px] text-slate-400 mt-0.5">Sample Next.js 15 Serverless route merging Postgres database queries with Gemini AI counseling.</p>
+                <h3 className="text-sm font-bold text-yellow-100 font-display">RESTful API Architecture Route Example</h3>
+                <p className="text-[11px] text-yellow-200/70 mt-0.5">Sample Next.js 15 Serverless route merging Postgres database queries with Gemini AI counseling.</p>
               </div>
               <button 
                 onClick={() => copyToClipboard(nextJsRouteCode)}
-                className="p-1.5 px-3 bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white rounded-lg border border-white/10 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
+                className="p-1.5 px-3 bg-white/5 hover:bg-white/10 text-yellow-200/85 hover:text-yellow-100 rounded-lg border border-white/10 text-[10px] flex items-center gap-1 transition-colors cursor-pointer"
               >
                 <Copy className="w-3 h-3 text-indigo-400" />
                 <span>{copied ? 'Copied' : 'Copy'}</span>
@@ -361,33 +361,33 @@ export async function POST(req: NextRequest) {
 
         {activeSub === 'stack' && (
           <div className="space-y-6">
-            <h3 className="text-sm font-bold text-white font-sans border-b border-white/10 pb-3">Technology Stack Breakdown</h3>
+            <h3 className="text-sm font-bold text-yellow-100 font-display border-b border-white/10 pb-3">Technology Stack Breakdown</h3>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs leading-relaxed">
               <div className="backdrop-blur-md bg-white/5 p-4 rounded-xl border border-white/10 space-y-1.5 shadow-xl">
                 <span className="text-indigo-400 font-bold block">Next.js 15 (React 19) Framework</span>
-                <p className="text-slate-305 text-[11px]">
+                <p className="text-yellow-200/85 text-[11px]">
                   Leverages Server Components (RSC) to handle rapid Server-side rendering for detailed college dynamic paths, and Client components for instant predictor calculations and interactive search interfaces.
                 </p>
               </div>
 
               <div className="backdrop-blur-md bg-white/5 p-4 rounded-xl border border-white/10 space-y-1.5 shadow-xl">
                 <span className="text-indigo-400 font-bold block">PostgreSQL Database + Prisma ORM</span>
-                <p className="text-slate-305 text-[11px]">
+                <p className="text-yellow-200/85 text-[11px]">
                   PostgreSQL handles multi-row relational consistency for JEE quotas, category cutoffs mapping, and user shortlists profiles. Prisma provides native type schemas and database queries safety checks.
                 </p>
               </div>
 
               <div className="backdrop-blur-md bg-white/5 p-4 rounded-xl border border-white/10 space-y-1.5 shadow-xl">
                 <span className="text-indigo-400 font-bold block">Gemini 3.5 Flash server-side integration</span>
-                <p className="text-slate-305 text-[11px]">
+                <p className="text-yellow-200/85 text-[11px]">
                   Processes user ranks alongside database eligibility matches to produce strategic choice-priorities order, evaluating computer science core versus brand value trades.
                 </p>
               </div>
 
               <div className="backdrop-blur-md bg-white/5 p-4 rounded-xl border border-white/10 space-y-1.5 shadow-xl">
                 <span className="text-indigo-400 font-bold block">Tailwind CSS v4 & Motion animations</span>
-                <p className="text-slate-305 text-[11px]">
+                <p className="text-yellow-200/85 text-[11px]">
                   Tailwind v4's supersonic compiler drives the dark visual canvas, paired with robust components for responsive transitions and micro interactions.
                 </p>
               </div>
@@ -397,40 +397,40 @@ export async function POST(req: NextRequest) {
 
         {activeSub === 'deployment' && (
           <div className="space-y-6">
-            <h3 className="text-sm font-bold text-white font-sans border-b border-white/10 pb-3">Cloud Deployment Roadmap</h3>
+            <h3 className="text-sm font-bold text-yellow-100 font-display border-b border-white/10 pb-3">Cloud Deployment Roadmap</h3>
             
             <div className="space-y-4">
               <div className="flex gap-4">
-                <div className="w-7 h-7 bg-white/5 border border-white/10 text-slate-300 rounded-full flex items-center justify-center shrink-0 font-bold font-mono text-[11px] mt-0.5 shadow-inner">
+                <div className="w-7 h-7 bg-white/5 border border-white/10 text-yellow-200/85 rounded-full flex items-center justify-center shrink-0 font-bold font-mono text-[11px] mt-0.5 shadow-inner">
                   1
                 </div>
                 <div>
-                  <span className="font-bold text-white text-xs block">Vercel Serverless Hosting</span>
-                  <p className="text-slate-305 text-[11px] mt-1 pr-6 leading-relaxed">
+                  <span className="font-bold text-yellow-100 text-xs block">Vercel Serverless Hosting</span>
+                  <p className="text-yellow-200/85 text-[11px] mt-1 pr-6 leading-relaxed">
                     Deploy the Next.js 15 App directly to Vercel. Global Edge distribution handles static college directory pages instantly. Express/Next APIs run on serverless cloud functions mapping DB lookups under 35ms.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4">
-                <div className="w-7 h-7 bg-white/5 border border-white/10 text-slate-300 rounded-full flex items-center justify-center shrink-0 font-bold font-mono text-[11px] mt-0.5 shadow-inner">
+                <div className="w-7 h-7 bg-white/5 border border-white/10 text-yellow-200/85 rounded-full flex items-center justify-center shrink-0 font-bold font-mono text-[11px] mt-0.5 shadow-inner">
                   2
                 </div>
                 <div>
-                  <span className="font-bold text-white text-xs block">Neon serverless PostgreSQL database</span>
-                  <p className="text-slate-305 text-[11px] mt-1 pr-6 leading-relaxed">
+                  <span className="font-bold text-yellow-100 text-xs block">Neon serverless PostgreSQL database</span>
+                  <p className="text-yellow-200/85 text-[11px] mt-1 pr-6 leading-relaxed">
                     Host the PostgreSQL relational records on Neon. Set the scale-to-zero free tier to optimize costs, and connect Prisma with pool managers to handle concurrent JEE counselor lookups during JoSAA result leaks.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4">
-                <div className="w-7 h-7 bg-white/5 border border-white/10 text-slate-300 rounded-full flex items-center justify-center shrink-0 font-bold font-mono text-[11px] mt-0.5 shadow-inner">
+                <div className="w-7 h-7 bg-white/5 border border-white/10 text-yellow-200/85 rounded-full flex items-center justify-center shrink-0 font-bold font-mono text-[11px] mt-0.5 shadow-inner">
                   3
                 </div>
                 <div>
-                  <span className="font-bold text-white text-xs block">Edge caching for Cutoffs Seating data</span>
-                  <p className="text-slate-305 text-[11px] mt-1 pr-6 leading-relaxed">
+                  <span className="font-bold text-yellow-100 text-xs block">Edge caching for Cutoffs Seating data</span>
+                  <p className="text-yellow-200/85 text-[11px] mt-1 pr-6 leading-relaxed">
                     Since JoSAA cutoffs are historical files (records do not change once published per year), set highly optimized Next.js ISR (Incremental Static Regeneration) cache rules like <code className="text-indigo-400 font-mono text-[10px] bg-black/30 px-2.5 py-0.5 rounded border border-white/5">revalidate: 86450</code>. This serves seating databases completely static off Vercel's global CDN cache, preserving Zero database load during high traffic!
                   </p>
                 </div>
@@ -440,7 +440,7 @@ export async function POST(req: NextRequest) {
         )}
       </div>
 
-      <div className="p-5 rounded-2xl border border-white/10 bg-white/5 text-slate-300 text-xs flex gap-3.5 shadow-xl backdrop-blur-md">
+      <div className="p-5 rounded-2xl border border-white/10 bg-white/5 text-yellow-200/85 text-xs flex gap-3.5 shadow-xl backdrop-blur-md">
         <Info className="w-5 h-5 text-indigo-400 shrink-0 mt-0.5" />
         <p className="leading-relaxed">
           The code schemas presented on this whitepaper tab represent the physical specifications for migrating this local Express full-stack development app to serverless scale-out Next.js 15 production environments.
