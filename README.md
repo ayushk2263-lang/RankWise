@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# RankWise
+# 🎓 RankWise
 
 ### Engineering Admissions Predictor & Analytics Platform
 
@@ -25,7 +25,7 @@ An intelligent, data-driven platform designed to help JEE aspirants explore engi
 
 ---
 
-## Overview
+## 📖 Overview
 
 RankWise is a full-stack engineering admissions intelligence platform that transforms historical admission records into actionable insights for students navigating the Indian engineering admission ecosystem.
 
@@ -33,14 +33,14 @@ The platform combines rank-based prediction, historical cutoff analysis, institu
 
 Rather than relying exclusively on static cutoff tables, RankWise provides a structured environment for evaluating admission opportunities and comparing academic alternatives.
 
-### Supported Admission Ecosystems
+### 📝 Supported Admission Ecosystems
 
 - Joint Entrance Examination (JEE Main)
 - Joint Entrance Examination (JEE Advanced)
 - Joint Seat Allocation Authority (JoSAA)
 - Joint Admission Counselling (JAC Delhi)
 
-### Supported Institution Categories
+### 🏛️ Supported Institution Categories
 
 - Indian Institutes of Technology (IITs)
 - National Institutes of Technology (NITs)
@@ -52,7 +52,7 @@ Rather than relying exclusively on static cutoff tables, RankWise provides a str
 
 ---
 
-## Live Deployment
+## 🚀 Live Deployment
 
 | Resource | Link |
 |---|---|
@@ -63,7 +63,7 @@ Rather than relying exclusively on static cutoff tables, RankWise provides a str
 
 ---
 
-## Key Highlights
+## ✨ Key Highlights
 
 | Capability | Description |
 |---|---|
@@ -80,9 +80,9 @@ Rather than relying exclusively on static cutoff tables, RankWise provides a str
 
 ---
 
-## Core Features
+## 🧩 Core Features
 
-### 1. Intelligent College Predictor
+### 🎯 1. Intelligent College Predictor
 
 The prediction engine evaluates a student's rank against available historical admission records to identify potentially suitable institutions and academic programs.
 
@@ -95,7 +95,7 @@ The prediction engine evaluates a student's rank against available historical ad
 
 The prediction system uses historical patterns as decision-support indicators rather than guaranteed admission outcomes.
 
-### 2. College Explorer
+### 🏫 2. College Explorer
 
 Explore engineering institutions and their available academic programs through a structured interface.
 
@@ -106,7 +106,7 @@ Explore engineering institutions and their available academic programs through a
 - Tuition and fee information.
 - Institution-specific insights.
 
-### 3. Interactive College Comparison
+### ⚖️ 3. Interactive College Comparison
 
 Evaluate institutions side by side using relevant academic, financial, and career-related indicators.
 
@@ -121,7 +121,7 @@ Evaluate institutions side by side using relevant academic, financial, and caree
 
 The comparison module helps students evaluate alternatives beyond institutional rankings alone.
 
-### 4. Historical Cutoff Analytics
+### 📊 4. Historical Cutoff Analytics
 
 Transform multi-year admission records into interactive visual insights.
 
@@ -131,7 +131,7 @@ Transform multi-year admission records into interactive visual insights.
 - Year-over-year cutoff variations.
 - Interactive charts powered by Recharts.
 
-### 5. Placement Intelligence
+### 💼 5. Placement Intelligence
 
 Explore available career outcome indicators across institutions and academic branches.
 
@@ -142,7 +142,7 @@ Explore available career outcome indicators across institutions and academic bra
 
 Placement figures depend on the availability and reporting period of the underlying data.
 
-### 6. Fee Calculator
+### 💰 6. Fee Calculator
 
 Estimate educational expenses using available institutional fee information and relevant concession parameters.
 
@@ -152,7 +152,7 @@ Estimate educational expenses using available institutional fee information and 
 - Academic expenditure comparison.
 - Financial decision support.
 
-### 7. Career Advisor
+### 🤖 7. Career Advisor
 
 An intelligent advisory interface designed to help students evaluate academic pathways and potential career opportunities.
 
@@ -162,7 +162,7 @@ An intelligent advisory interface designed to help students evaluate academic pa
 - Analysis of available placement information.
 - Gemini integration for AI-assisted capabilities.
 
-### 8. Personalized Dashboard
+### 🏠 8. Personalized Dashboard
 
 A centralized workspace for exploring admission information and accessing the platform's analytical tools.
 
@@ -174,9 +174,9 @@ A centralized workspace for exploring admission information and accessing the pl
 
 ---
 
-## Technology Stack
+## 🛠️ Technology Stack
 
-### Frontend
+### 🎨 Frontend
 
 | Technology | Purpose |
 |---|---|
@@ -189,7 +189,7 @@ A centralized workspace for exploring admission information and accessing the pl
 | Lucide React | Interface icons |
 | React Markdown | Markdown content rendering |
 
-### Backend and AI
+### ⚙️ Backend and AI
 
 | Technology | Purpose |
 |---|---|
@@ -200,7 +200,7 @@ A centralized workspace for exploring admission information and accessing the pl
 | esbuild | Server-side production bundling |
 | tsx | TypeScript execution during development |
 
-### Data and Storage
+### 🗄️ Data and Storage
 
 | Technology | Purpose |
 |---|---|
@@ -208,7 +208,7 @@ A centralized workspace for exploring admission information and accessing the pl
 | IndexedDB | Browser-based persistent storage |
 | LocalStorage | User preferences and application state |
 
-### Deployment and Development
+### ☁️ Deployment and Development
 
 | Technology | Purpose |
 |---|---|
@@ -220,7 +220,7 @@ A centralized workspace for exploring admission information and accessing the pl
 
 ---
 
-## System Architecture
+## 🏗️ System Architecture
 
 The following diagram illustrates the high-level logical architecture of RankWise.
 
@@ -256,7 +256,7 @@ flowchart TD
     R --> B
 ```
 
-### Architectural Principles
+### 🧱 Architectural Principles
 
 - Modular frontend components.
 - Separation of interface, data, and prediction responsibilities.
@@ -268,7 +268,7 @@ flowchart TD
 
 ---
 
-## Prediction Workflow
+## 🔄 Prediction Workflow
 
 ```mermaid
 flowchart TD
@@ -293,7 +293,7 @@ flowchart TD
     L --> O[Evaluate Fees and Placements]
 ```
 
-### Admission Classification
+### 🎯 Admission Classification
 
 | Classification | Interpretation |
 |---|---|
@@ -305,11 +305,11 @@ These classifications are heuristic estimates and should not be interpreted as s
 
 ---
 
-## Data Architecture
+## 📂 Data Architecture
 
 RankWise organizes historical admission information and institutional metadata into structured application data modules.
 
-### Data Categories
+### 🗂️ Data Categories
 
 - Institution information.
 - Academic programs and branches.
@@ -319,7 +319,7 @@ RankWise organizes historical admission information and institutional metadata i
 - Available placement metrics.
 - Tuition and fee information.
 
-### Historical Coverage
+### 📅 Historical Coverage
 
 | Year | Historical Dataset |
 |---|---|
@@ -331,7 +331,7 @@ RankWise organizes historical admission information and institutional metadata i
 
 Coverage may vary across institutions, programs, categories, and counselling rounds.
 
-### Data Processing Pipeline
+### 🔀 Data Processing Pipeline
 
 ```mermaid
 flowchart LR
@@ -348,7 +348,7 @@ flowchart LR
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 RankWise/
@@ -391,9 +391,9 @@ RankWise/
 
 ---
 
-## Getting Started
+## 🚀 Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 Ensure the following tools are installed:
 
@@ -404,19 +404,19 @@ Ensure the following tools are installed:
 
 A recent Node.js LTS release is recommended.
 
-### 1. Clone the Repository
+### 📥 1. Clone the Repository
 
 ```bash
 git clone https://github.com/ayushk2263-lang/RankWise.git
 ```
 
-### 2. Navigate to the Project
+### 📂 2. Navigate to the Project
 
 ```bash
 cd RankWise
 ```
 
-### 3. Install Dependencies
+### 📦 3. Install Dependencies
 
 ```bash
 npm install
@@ -428,7 +428,7 @@ Alternatively, install dependencies using the existing lockfile:
 npm ci
 ```
 
-### 4. Configure Environment Variables
+### 🔑 4. Configure Environment Variables
 
 Create a `.env` file using the provided `.env.example` as a reference.
 
@@ -440,7 +440,7 @@ PORT=3000
 
 Never commit actual API credentials to the repository.
 
-### 5. Start the Development Server
+### ▶️ 5. Start the Development Server
 
 ```bash
 npm run dev
@@ -452,7 +452,7 @@ The development workflow executes the TypeScript server using `tsx` and integrat
 
 ---
 
-## Production Build
+## 📦 Production Build
 
 Generate the optimized application build:
 
@@ -470,7 +470,7 @@ npm run start
 
 ---
 
-## Available Commands
+## 💻 Available Commands
 
 | Command | Description |
 |---|---|
@@ -484,11 +484,11 @@ npm run start
 
 ---
 
-## Deployment
+## ☁️ Deployment
 
 RankWise is hosted on Vercel.
 
-### Deployment Steps
+### 📋 Deployment Steps
 
 1. Fork or clone the GitHub repository.
 2. Sign in to Vercel.
@@ -499,13 +499,13 @@ RankWise is hosted on Vercel.
 
 The repository includes a dedicated Vercel configuration and API directory for its cloud deployment setup.
 
-### Live Application
+### 🌐 Live Application
 
 https://rank-wise-three.vercel.app/
 
 ---
 
-## Engineering Highlights
+## 💡 Engineering Highlights
 
 RankWise demonstrates practical software engineering concepts through:
 
@@ -525,7 +525,7 @@ The project brings together software engineering, data analytics, and intelligen
 
 ---
 
-## Security and Privacy
+## 🔐 Security and Privacy
 
 - Keep Gemini API credentials outside version-controlled files.
 - Configure sensitive environment variables through the hosting platform.
@@ -538,7 +538,7 @@ These are security practices for maintaining and extending the application, not 
 
 ---
 
-## Quality Assurance
+## 🧪 Quality Assurance
 
 The project provides TypeScript-based static checking.
 
@@ -552,7 +552,7 @@ Production build verification:
 npm run build
 ```
 
-### Recommended Functional Testing
+### ✅ Recommended Functional Testing
 
 - Valid and invalid rank inputs.
 - CRL and category-based prediction.
@@ -566,42 +566,43 @@ npm run build
 
 ---
 
-## Screenshots
+## 📸 Screenshots
 
-<!--
-Upload screenshots to a screenshots/ directory
-and uncomment the following sections.
+### 🏠 Dashboard
+<img width="1895" height="919" alt="image" src="https://github.com/user-attachments/assets/7034a66e-04f8-4c90-871c-e3189b08a915" />
 
-### Dashboard
 
-![RankWise Dashboard](screenshots/dashboard.png)
+### 🎯 Intelligent College Predictor
 
-### College Predictor
 
-![College Predictor](screenshots/predictor.png)
+### 🏫 College Explorer
+<img width="1409" height="879" alt="image" src="https://github.com/user-attachments/assets/62e97c8f-9ded-415a-bae6-a75b9e0e1903" />
 
-### College Comparison
 
-![College Comparison](screenshots/comparison.png)
+### ⚖️ College Comparison
+<img width="1515" height="820" alt="image" src="https://github.com/user-attachments/assets/21f8eaed-34db-459b-89fe-4b47a998caa9" />
+<img width="1461" height="857" alt="image" src="https://github.com/user-attachments/assets/dec7688d-f5c8-4f55-9d2f-5107ea8e6517" />
+<img width="1467" height="896" alt="image" src="https://github.com/user-attachments/assets/829f76a7-8660-484c-aa31-0bf9fce4c0c0" />
 
-### Historical Analytics
 
-![Historical Analytics](screenshots/analytics.png)
+### 📊 Historical Cutoff Analytics
+<img width="1573" height="906" alt="image" src="https://github.com/user-attachments/assets/f33b35d0-8ee2-4bda-92a4-9bfc14ca44b6" />
 
-### Career Advisor
 
-![Career Advisor](screenshots/advisor.png)
+### 💰 Fee Calculator
+<img width="440" height="826" alt="image" src="https://github.com/user-attachments/assets/5e37d4a9-65a3-4e75-9255-00260f06934e" />
+<img width="417" height="539" alt="image" src="https://github.com/user-attachments/assets/d1bf3d9a-a0ca-4285-b761-a25602f359c5" />
 
-### Fee Calculator
 
-![Fee Calculator](screenshots/fee-calculator.png)
--->
+### 🤖 AI-Powered Career Advisor
+<img width="1445" height="834" alt="image" src="https://github.com/user-attachments/assets/29d7988f-ce80-410e-ada0-fd9470de3624" />
+
 
 ---
 
-## Roadmap
+## 🗺️ Roadmap
 
-### Existing Capabilities
+### ✅ Existing Capabilities
 
 - [x] Rank-based college prediction
 - [x] Historical cutoff analysis
@@ -614,7 +615,7 @@ and uncomment the following sections.
 - [x] Browser-based persistence
 - [x] Vercel deployment
 
-### Future Enhancements
+### 🔮 Future Enhancements
 
 - [ ] Expand historical dataset coverage
 - [ ] Add new counselling-year records
@@ -629,7 +630,7 @@ and uncomment the following sections.
 
 ---
 
-## Limitations and Disclaimer
+## ⚠️ Limitations and Disclaimer
 
 RankWise is an independent educational and decision-support project.
 
@@ -642,7 +643,7 @@ RankWise is an independent educational and decision-support project.
 
 Students should verify admission-related information through official counselling authorities and institutional websites.
 
-### Official Resources
+### 🔗 Official Resources
 
 - [JoSAA](https://josaa.nic.in/)
 - [JEE Main](https://jeemain.nta.nic.in/)
@@ -653,7 +654,7 @@ RankWise is not officially affiliated with JoSAA, NTA, JAC Delhi, or any partici
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 Contributions, suggestions, and constructive feedback are welcome.
 
@@ -681,7 +682,7 @@ git push origin feature/your-feature
 
 ---
 
-## License
+## 📄 License
 
 This project is licensed under the MIT License.
 
@@ -689,7 +690,7 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-## Author
+## 👨‍💻 Author
 
 ### Ayush Kumar
 
@@ -706,7 +707,7 @@ Passionate about software engineering, full-stack development, intelligent syste
 
 <div align="center">
 
-### RankWise
+### 🎓 RankWise
 
 **Transforming historical admission data into informed academic decisions.**
 
