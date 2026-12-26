@@ -573,6 +573,8 @@ npm run build
 
 
 ### 🎯 Intelligent College Predictor
+<img width="1511" height="897" alt="image" src="https://github.com/user-attachments/assets/f456bff8-dcf3-4c99-8fea-c960667ba92d" />
+<img width="1463" height="837" alt="image" src="https://github.com/user-attachments/assets/02ac336b-2001-41e8-b485-9b8bf85b1722" />
 
 
 ### 🏫 College Explorer
